@@ -1,135 +1,7 @@
 {
- "updated": "2026-11-28T11:47",
+ "updated": "2026-11-29T11:58",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-11-28",
-   "end": null,
-   "time": "09:00",
-   "title": "Adventssamstage im Gärtnerhof Jeutter – Samstag, 28. November 2026",
-   "org": "Gärtnerhof Jeutter",
-   "place": "Gärtnerhof Jeutter",
-   "desc": "​Der Gärtnerhof Jeutter lädt an den Adventssamstagen herzlich zu stimmungsvollen Veranstaltungen für Groß und Klein ein.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/18/14/04/56195863/bildformat_veranstaltungen_eventkalender-stadt-goeppingen_adventssamstag1_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/ho9y88gxfq",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-11-28",
-   "end": null,
-   "time": "10:00",
-   "title": "Adventsprogramm bei Bücher tun Gutes-family",
-   "link": "https://www.ebersbach.de//Adventsprogramm-bei-Buecher-tun-Gutes-family-event-appointment4705",
-   "org": "Bücher tun Gutes e.V.",
-   "place": "Ebersbach",
-   "desc": "Alle Termine im Kinderbuchladen im Bahnhof Ebersbach außer 27.11.: Adventsfilm im Kinder- und Jugendzentrum E3 5.12.: Bilderbuchkino beim Ebersbacher Adventszauber ( Familienzelt Hauptstraße ) 6.12.: Bilderbuchkino beim Ebersbacher Adventszauber ( Familienzelt Hauptstraße )",
-   "region": "Ebersbach",
-   "importance": 2
-  },
-  {
-   "start": "2026-11-28",
-   "end": null,
-   "time": "12:00",
-   "title": "Holzheimer Weihnachtsmarkt – Weihnachtsmarkt",
-   "org": "Bezirksamt Holzheim",
-   "place": "Holzheim",
-   "desc": "Am Samstag, dem 28. November, findet ab 12.00 Uhr der Holzheimer Weihnachtsmarkt statt.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2023/09/04/11/54/35350239/weihnachtsmarktholzheim_512.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/gobimtoj33",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-11-28",
-   "end": null,
-   "time": "15:00",
-   "title": "11.Werkstatt Weihnachtsmarkt – Kunst- und Designmarkt aus unterschiedlichen Materialien von über 20 Ausstellern.",
-   "org": "Event Manufaktur Markus Und Daniela Böhnel",
-   "place": "Metallbau Markus Böhnel",
-   "desc": "Design- und Handwerkskunst aus unterschiedlichen Materialien von über 20 Ausstellern.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/10/07/52/16592004/whatsapp-image-2026-11-08-at-13_512_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hnyxfkzdml",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-11-28",
-   "end": null,
-   "time": "17:00",
-   "title": "Dorfweihnacht",
-   "link": "https://www.ebersbach.de//Dorfweihnacht-event-appointment4359",
-   "org": "RVI Büchenbronn e.V.",
-   "place": "Dorfgemeinschaftshaus Büchenbronn",
-   "desc": "",
-   "region": "Ebersbach",
-   "importance": 2
-  },
-  {
-   "start": "2026-11-28",
-   "end": null,
-   "time": "19:00",
-   "title": "Magical Advent Night – Ein Abend voller Musik, Licht und Magie",
-   "org": "Katharina Campos Aquino",
-   "place": "TRESOR im Weberpark",
-   "desc": "Für alle, die es kaum erwarten können, daß es Weihnachten wird.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/10/18/20/06/58966512/bazaart_2026-10-18_200624_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hnc19ua9cf",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-11-28",
-   "end": null,
-   "time": "19:15",
-   "title": "Himmlisches Kino – Filmabend „Das brennende Herz“(FSK 6)",
-   "org": "Filmteam St. Maria",
-   "place": "Katholisches Gemeindehaus St. Maria",
-   "desc": "Was gibt Menschen Halt, wenn das Leben herausfordert? Der Film zeigt anhand persönlicher Erfahrungen, wie Menschen Hoffnung, Orientierung und innere Stärke finden.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/10/28/17/39/02710310/himmlisches_kino_a4_300dpi_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hnmyzxgxsz",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-11-28",
-   "end": null,
-   "time": "19:30",
-   "title": "Deathstravaganza – Heavy Metal in der Krypta",
-   "org": "Fabrik für Kunst und Kultur E.v.",
-   "place": "Chapel Krypta",
-   "desc": "Vier Metal Bands aus der Region in der Krypta",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/08/13/04572213/186959_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hobwjdby8z",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-11-28",
-   "end": null,
-   "time": "20:00",
-   "title": "Shuteen Erdenebaatar & Nils Kugelmann – Under the Same Stars",
-   "org": "ODEON Kultur & Kontakt e.V.",
-   "place": "Altes E-Werk",
-   "desc": "„Das Beste, was man aktuell hören kann“ (SWR Kultur)",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/08/06/17/16/58506902/261128_kv1_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hl3eko65iq",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-11-28",
-   "end": null,
-   "time": "20:00",
-   "title": "Samstags: Tanzen & Party mit Discofox und mehr",
-   "org": "Tanzlokal Bamboleo Göppingen",
-   "place": "Tanzlokal Bamboleo",
-   "desc": "Wir nehmen Euch mit auf eine musikalische Zeitreise der größten Fox-Hits von damals bis heute, internationale und deutsche Schlager und natürlich auch Freestyle und Dancefloor zum Abtanzen.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/10/24/09/42/07026252/2026-11-28_ingo_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hlq8yn33g6",
-   "region": "Göppingen",
-   "importance": 1
-  },
   {
    "start": "2026-11-29",
    "end": null,
@@ -141,18 +13,6 @@
    "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/06/01/18/01/49897890/21--------photo-exhibit-square_256.svg",
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/hj2nt5lkly",
    "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-11-29",
-   "end": null,
-   "time": "10:00",
-   "title": "CREDO spezial: Menschenskinder",
-   "link": "https://www.ebersbach.de//CREDO-spezial-Menschenskinder-event-appointment4519",
-   "org": "Evangelisch-methodistische Kirche",
-   "place": "Ebersbach · Das CREDO Evangelisch-methodistische Kirche",
-   "desc": "",
-   "region": "Ebersbach",
    "importance": 2
   },
   {
@@ -788,9 +648,9 @@
    "time": "16:00",
    "title": "Adventsprogramm bei Bücher tun Gutes-family",
    "link": "https://www.ebersbach.de//Adventsprogramm-bei-Buecher-tun-Gutes-family-event-appointment4709",
-   "org": "",
-   "place": "",
-   "desc": "",
+   "org": "Bücher tun Gutes e.V.",
+   "place": "Ebersbach",
+   "desc": "Alle Termine im Kinderbuchladen im Bahnhof Ebersbach außer 27.11.: Adventsfilm im Kinder- und Jugendzentrum E3 5.12.: Bilderbuchkino beim Ebersbacher Adventszauber ( Familienzelt Hauptstraße ) 6.12.: Bilderbuchkino beim Ebersbacher Adventszauber ( Familienzelt Hauptstraße )",
    "region": "Ebersbach",
    "importance": 2
   },
@@ -864,8 +724,8 @@
    "time": "15:00",
    "title": "Adventlicher Nachmittag mit Kaffee, Gebäck und Musik",
    "link": "https://www.ebersbach.de//Adventlicher-Nachmittag-mit-Kaffee-Gebaeck-und-Musik-event-appointment4959",
-   "org": "",
-   "place": "",
+   "org": "Stadtseniorenrat",
+   "place": "Haus Filsblick",
    "desc": "",
    "region": "Ebersbach",
    "importance": 2
@@ -939,9 +799,9 @@
    "time": "14:30",
    "title": "KKC - Weihnachtsgeschenke basteln",
    "link": "https://www.ebersbach.de//KKC-Weihnachtsgeschenke-basteln-event-appointment4937",
-   "org": "",
-   "place": "",
-   "desc": "",
+   "org": "Dorfgemeinschaft Bünzwangen e.V.",
+   "place": "Bünzwangen",
+   "desc": "Treffpunkt im Historischen Rathaus Bünzwangen",
    "region": "Ebersbach",
    "importance": 2
   },
@@ -1818,6 +1678,32 @@
    "importance": 1
   },
   {
+   "start": "2027-01-13",
+   "end": null,
+   "time": "19:00",
+   "title": "Was die Propheten des Alten Testaments uns zu sagen haben",
+   "org": "Kath. Erwachsenenbildung Kreis Göppingen e.V.",
+   "place": "",
+   "desc": "Kleine Galerie der Propheten – Vierteilige Online-Reihe mit Johannes J. Frühbauer",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/07/06/15/27/45431660/270113_propheten_ii_daniel_michelangelo_buonarroti_wikimedia_public_domain_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hk551bi5aw",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-01-13",
+   "end": null,
+   "time": "19:30",
+   "title": "Schönheit der Astrophysik - online – Eine Gemeinschaftsveranstaltung mit der vhs Erding und vhs SüdOst im Landkreis München",
+   "org": "Volkshochschule Göppingen - Ferienprogramm",
+   "place": "",
+   "desc": "Die Astronomie gehört zu den schönsten Wissenschaften überhaupt, weil wir mit ihr faszinierende und atemberaubend ästhetische Aufnahmen gewinnen.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/11/20/13/53/28136487/vhs_gp_sch_logo_4c-02_1920x1280_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hjjxy2yv97",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
    "start": "2027-01-14",
    "end": null,
    "time": "17:00",
@@ -2020,6 +1906,42 @@
    "desc": "",
    "region": "Ebersbach",
    "importance": 0
+  },
+  {
+   "start": "2027-04-11",
+   "end": null,
+   "time": "13:00",
+   "title": "Ebersbacher Frühling",
+   "link": "https://www.ebersbach.de//Ebersbacher-Fruehling-event-appointment4932",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 1
+  },
+  {
+   "start": "2027-04-13",
+   "end": null,
+   "time": "19:00",
+   "title": "Linux-Café mitmacherei",
+   "link": "https://www.ebersbach.de//Linux-Cafe-mitmacherei-event-appointment4853",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 0
+  },
+  {
+   "start": "2027-04-17",
+   "end": null,
+   "time": "14:00",
+   "title": "Repair-Café mitmacherei",
+   "link": "https://www.ebersbach.de//Repair-Cafe-mitmacherei-event-appointment4864",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 1
   }
  ]
 }
