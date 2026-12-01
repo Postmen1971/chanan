@@ -1,20 +1,7 @@
 {
- "updated": "2026-11-30T13:42",
+ "updated": "2026-12-01T21:08",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-11-30",
-   "end": null,
-   "time": "13:30",
-   "title": "Gemütlicher Spaziergang durch Göppingen – Bänkle-Tour - frische Luft und Kaffeeduft",
-   "org": "Stadt Göppingen - Seniorennetzwerk",
-   "place": "Bürgerhaus Göppingen",
-   "desc": "Neues Angebot des Seniorennetzwerk Göppingen für neu zugezogene und alteingesessene Seniorinnen und Senioren.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2025/08/12/07/44/40959019/baenkletour_moerikeanlage_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h9ax3rlak0",
-   "region": "Göppingen",
-   "importance": 1
-  },
   {
    "start": "2026-12-01",
    "end": null,
@@ -26,19 +13,6 @@
    "desc": "",
    "region": "Ebersbach",
    "importance": 2
-  },
-  {
-   "start": "2026-12-01",
-   "end": null,
-   "time": "16:00",
-   "title": "Stolpersteine in Göppingen – Führungen",
-   "org": "ipunkt im Rathaus",
-   "place": "ipunkt im Rathaus",
-   "desc": "Seit 1992 verlegt der Kölner Künstler Gunter Demning Stolpersteine. Es sind handgefertigte Kunstobjekte, die als Blickfang in den Gehweg eingelassen werden.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/01/04/12/00/04914182/10_stolperstein-fuehrung_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h2sy48a58y",
-   "region": "Göppingen",
-   "importance": 1
   },
   {
    "start": "2026-12-01",
@@ -230,19 +204,6 @@
    "place": "Stadtbibliothek Ebersbach",
    "desc": "",
    "region": "Ebersbach",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-04",
-   "end": null,
-   "time": "17:00",
-   "title": "Klassizistische Stadt im weihnachtlichen Lichterglanz",
-   "org": "ipunkt im Rathaus",
-   "place": "ipunkt im Rathaus",
-   "desc": "Ein Abendspaziergang über die klassizistische Stadt",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/01/04/15/58/59010405/41_klassizistische-stadt-im-weihnachtlichen-glanz-_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/gs5hi3chk3",
-   "region": "Göppingen",
    "importance": 2
   },
   {
@@ -750,6 +711,19 @@
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/hl3fkshcz0",
    "region": "Göppingen",
    "importance": 1
+  },
+  {
+   "start": "2026-12-11",
+   "end": null,
+   "time": "20:00",
+   "title": "Waiting for christmas – Gospelkonzert",
+   "org": "Kirchenmusik Kreativ e.V.",
+   "place": "Reuschkirche",
+   "desc": "Der Gospelchor Joyful Voices & Band laden zum Benefizkonzert \"Waiting for christmas\" in die Reuschkirche ein.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/30/17/48/25626307/waitingforchristmas-2025-post_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hond714hba",
+   "region": "Göppingen",
+   "importance": 2
   },
   {
    "start": "2026-12-12",
@@ -1317,6 +1291,19 @@
    "importance": 2
   },
   {
+   "start": "2026-12-24",
+   "end": null,
+   "time": "16:00",
+   "title": "Heiligabend Gottesdienst – Stadthalle Göppingen",
+   "org": "Panorama Kirche Göppingen",
+   "place": "Stadthalle",
+   "desc": "Starte dein Weihnachten mit uns",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/27/14/46/48265964/heiligabend-flyer-01-vorderseite_dinlang--16-9_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hojwodys12",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
    "start": "2026-12-26",
    "end": "2026-12-25",
    "time": "21:00",
@@ -1513,7 +1500,7 @@
    "start": "2027-01-10",
    "end": null,
    "time": "15:00",
-   "title": "Von dem Flötchen, das zaubern konnte – mit Theater TamBamura",
+   "title": "Von dem Flötchen, das zaubern kann – mit Theater TamBambura",
    "org": "ODEON Kultur & Kontakt e.V.",
    "place": "Altes E-Werk",
    "desc": "Zauberhaftes Märchentheaterstück für Kids ab 4",
@@ -1625,11 +1612,36 @@
    "importance": 1
   },
   {
+   "start": "2027-01-15",
+   "end": null,
+   "time": "20:00",
+   "title": "Masaa · STIMMKLANG Festival – Terre Humaine",
+   "org": "ODEON Kultur & Kontakt e.V.",
+   "place": "Altes E-Werk",
+   "desc": "Masaa bedeutet auf Arabisch „Abend“ – Zeit des Zusammenkommens, Erzählens und Zuhörens.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/07/30/12/05/40198806/270115_kv1_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hkvg4k56sx",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
    "start": "2027-01-16",
    "end": null,
    "time": "11:00",
    "title": "Selbstverteidigungskurs",
    "link": "https://www.ebersbach.de//Selbstverteidigungskurs-event-appointment4902",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 1
+  },
+  {
+   "start": "2027-01-23",
+   "end": null,
+   "time": "04:30",
+   "title": "Tagesskiausfahrt Montafon",
+   "link": "https://www.ebersbach.de//Tagesskiausfahrt-Montafon-event-appointment4975",
    "org": "",
    "place": "",
    "desc": "",
@@ -1666,6 +1678,18 @@
    "time": "15:00",
    "title": "Gedächtnistraining mit Aktivierung",
    "link": "https://www.ebersbach.de//Gedaechtnistraining-mit-Aktivierung-event-appointment4922",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 1
+  },
+  {
+   "start": "2027-01-30",
+   "end": null,
+   "time": "17:00",
+   "title": "Fackelwanderung (trockene Witterung)",
+   "link": "https://www.ebersbach.de//Fackelwanderung-trockene-Witterung-event-appointment4977",
    "org": "",
    "place": "",
    "desc": "",
@@ -1731,6 +1755,18 @@
    "desc": "",
    "region": "Ebersbach",
    "importance": 1
+  },
+  {
+   "start": "2027-02-27",
+   "end": null,
+   "time": "20:00",
+   "title": "Hauptversammlung",
+   "link": "https://www.ebersbach.de//Hauptversammlung-event-appointment4979",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 0
   },
   {
    "start": "2027-03-04",
@@ -1815,42 +1851,6 @@
    "desc": "",
    "region": "Ebersbach",
    "importance": 0
-  },
-  {
-   "start": "2027-04-11",
-   "end": null,
-   "time": "13:00",
-   "title": "Ebersbacher Frühling",
-   "link": "https://www.ebersbach.de//Ebersbacher-Fruehling-event-appointment4932",
-   "org": "",
-   "place": "",
-   "desc": "",
-   "region": "Ebersbach",
-   "importance": 1
-  },
-  {
-   "start": "2027-04-13",
-   "end": null,
-   "time": "19:00",
-   "title": "Linux-Café mitmacherei",
-   "link": "https://www.ebersbach.de//Linux-Cafe-mitmacherei-event-appointment4853",
-   "org": "",
-   "place": "",
-   "desc": "",
-   "region": "Ebersbach",
-   "importance": 0
-  },
-  {
-   "start": "2027-04-17",
-   "end": null,
-   "time": "14:00",
-   "title": "Repair-Café mitmacherei",
-   "link": "https://www.ebersbach.de//Repair-Cafe-mitmacherei-event-appointment4864",
-   "org": "",
-   "place": "",
-   "desc": "",
-   "region": "Ebersbach",
-   "importance": 1
   }
  ]
 }
