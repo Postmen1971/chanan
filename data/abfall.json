@@ -1,12 +1,7 @@
 {
- "updated": "2026-12-05T11:58",
+ "updated": "2026-12-06T11:55",
  "source": "AWB Landkreis Göppingen",
  "items": [
-  {
-   "date": "2026-12-04",
-   "type": "rest",
-   "title": "Hausmüll"
-  },
   {
    "date": "2026-12-08",
    "type": "bio",
