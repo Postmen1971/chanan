@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:29",
+ "updated": "2026-12-08T14:29",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
   {
@@ -1354,6 +1354,32 @@
    "place": "",
    "desc": "",
    "region": "Ebersbach",
+   "importance": 1
+  },
+  {
+   "start": "2027-01-22",
+   "end": null,
+   "time": "20:00",
+   "title": "Badi Assad & Sérgio Pererê · STIMMKLANG Festival",
+   "org": "ODEON Kultur & Kontakt e.V.",
+   "place": "Altes E-Werk",
+   "desc": "Lebendig, berührend, spirituell: in „Bentu“ verbinden Badi Assad und Sérgio Pererê afro- brasilianische Traditionen, virtuoses Gitarrenspiel, Body Percussion und zweistimmigen Gesang.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/07/30/12/39/55819123/270122_kv1_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hkvhbf8f90",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
+   "start": "2027-01-22",
+   "end": null,
+   "time": "20:00",
+   "title": "𝗧𝗔𝗡𝗭𝗧𝗥𝗘𝗙𝗙 𝗮𝗺 𝗙𝗿𝗲𝗶𝘁𝗮𝗴",
+   "org": "Tanzlokal Bamboleo Göppingen",
+   "place": "Tanzlokal Bamboleo",
+   "desc": "mit DJ Frank 💃🏻🕺🏻",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/11/10/45/20049108/2027-01-22_freitag_256.svg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/ho23j0o9pv",
+   "region": "Göppingen",
    "importance": 1
   },
   {
