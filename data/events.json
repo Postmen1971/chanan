@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:29",
+ "updated": "2026-12-09T16:46",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
   {
@@ -34,8 +34,8 @@
    "time": "19:00",
    "title": "Mäschlestreff",
    "link": "https://www.ebersbach.de//Maeschlestreff-event-appointment4423",
-   "org": "Dorfgemeinschaft Bünzwangen e.V.",
-   "place": "Historisches Rathaus Bünzwangen",
+   "org": "",
+   "place": "",
    "desc": "",
    "region": "Ebersbach",
    "importance": 0
@@ -71,8 +71,8 @@
    "time": "17:00",
    "title": "Café Asyl",
    "link": "https://www.ebersbach.de//Cafe-Asyl-event-appointment3728",
-   "org": "Flüchtlingshilfe Ebersbach",
-   "place": "Evangelisches Gemeindezentrum",
+   "org": "",
+   "place": "",
    "desc": "",
    "region": "Ebersbach",
    "importance": 0
@@ -135,8 +135,8 @@
    "time": "12:00",
    "title": "Mittagstisch",
    "link": "https://www.ebersbach.de//Mittagstisch-event-appointment4435",
-   "org": "Kirchengemeinde Ebersbach",
-   "place": "Gemeindehaus Bünzwangen",
+   "org": "",
+   "place": "",
    "desc": "",
    "region": "Ebersbach",
    "importance": 0
@@ -152,19 +152,6 @@
    "desc": "Treffpunkt im Historischen Rathaus Bünzwangen",
    "region": "Ebersbach",
    "importance": 2
-  },
-  {
-   "start": "2026-12-11",
-   "end": null,
-   "time": "15:30",
-   "title": "TÜRKCE HİKAYE ADASI Geschichteninsel in türkischer Sprache",
-   "org": "Stadtbibliothek Göppingen",
-   "place": "Stadtbibliothek",
-   "desc": "TÜRKCE HİKAYE ADASI Gönüllü hikaye anlatıcıları, 4 yaş ve üzeri çocuklara Türkçe hikayeler okuyor. Taucht ab in die Welt der Geschichten und Bücher.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/06/11/14/58/30024496/geschichteninsel-bild-tuerkische_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/gqepzflkxv",
-   "region": "Göppingen",
-   "importance": 1
   },
   {
    "start": "2026-12-11",
@@ -232,19 +219,6 @@
   {
    "start": "2026-12-12",
    "end": null,
-   "time": "10:30",
-   "title": "Historische Stadtführungen – Führungen",
-   "org": "ipunkt im Rathaus",
-   "place": "ipunkt im Rathaus",
-   "desc": "In Göppingen gibt es vieles zu entdecken - für Einheimische wie für Gäste.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/12/17/09/14/57617691/1_historische-stadtfuehrung-1_512.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h2suz6b91v",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-12",
-   "end": null,
    "time": "11:00",
    "title": "Geschichteninsel ОСТРІВ ІСТОРІЙ (UA) – für Kinder ab 4 - 8 Jahren",
    "org": "Stadtbibliothek Göppingen",
@@ -261,8 +235,8 @@
    "time": "14:00",
    "title": "Repair-Café mitmacherei",
    "link": "https://www.ebersbach.de//Repair-Cafe-mitmacherei-event-appointment3631",
-   "org": "mitmacherei",
-   "place": "Seminarräume in der Kirchbergstr. 2",
+   "org": "Das Repair-Café in Ebersbach",
+   "place": "Ebersbach",
    "desc": "Seminarräume unterhalb der Stadtbibliothek Kirchbergstraße 2, Ebersbach an der Fils",
    "region": "Ebersbach",
    "importance": 1
@@ -307,6 +281,19 @@
   {
    "start": "2026-12-12",
    "end": null,
+   "time": "20:00",
+   "title": "Almhüttenrocker LIVE im WinterZauber – Rock · Pop · Oldies · Schlager · Party – Musik für alle!",
+   "org": "WinterZauber P5 Göppingen",
+   "place": "LAMBERT GmbH",
+   "desc": "Die Almhüttenrocker live im WinterZauber im Weberpark – Eintritt frei, Hutgeld gern gesehen.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/08/11/03/15500308/almhuettenrocker_titelbild_16x9_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hovvbdioto",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
+   "start": "2026-12-12",
+   "end": null,
    "time": "21:00",
    "title": "TWO IDIOTS OF DUTY – Acoustic Live Music | Rock Classics, Pop Hits & Pub Anthems",
    "org": "Irischer Kulturverein Göppingen e.V.",
@@ -323,7 +310,7 @@
    "time": "11:00",
    "title": "Roßwälder Weihnachtsmarkt",
    "link": "https://www.ebersbach.de//Rosswaelder-Weihnachtsmarkt-event-appointment3714",
-   "org": "Förderverein der Grundschule Roßwälden",
+   "org": "Förderverein der Grundschule Roßwälden e. V.",
    "place": "Roßwälden",
    "desc": "",
    "region": "Ebersbach",
@@ -349,7 +336,7 @@
    "title": "Weilermer Dorfweihnacht",
    "link": "https://www.ebersbach.de//Weilermer-Dorfweihnacht-event-appointment4962",
    "org": "Gesangverein Eintracht Weiler",
-   "place": "Feuerwehrmagazin Weiler",
+   "place": "",
    "desc": "",
    "region": "Ebersbach",
    "importance": 2
@@ -588,6 +575,19 @@
    "importance": 1
   },
   {
+   "start": "2026-12-18",
+   "end": null,
+   "time": "22:00",
+   "title": "Santa is coming – Party im WinterZauber – DJ Lukkes & Dennis Musiol · Hip-Hop, Mixed Music, House",
+   "org": "WinterZauber P5 Göppingen",
+   "place": "LAMBERT GmbH",
+   "desc": "Die Weihnachtsparty im WinterZauber mit DJ Lukkes und Dennis Musiol – ab 18, Einlass 22 Uhr.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/08/22/24/22648391/santaiscoming_titelbild_16x9_512.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/howdk97zb8",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
    "start": "2026-12-19",
    "end": null,
    "time": "09:00",
@@ -610,19 +610,6 @@
    "place": "Ebersbach",
    "desc": "Alle Termine im Kinderbuchladen im Bahnhof Ebersbach außer 27.11.: Adventsfilm im Kinder- und Jugendzentrum E3 5.12.: Bilderbuchkino beim Ebersbacher Adventszauber ( Familienzelt Hauptstraße ) 6.12.: Bilderbuchkino beim Ebersbacher Adventszauber ( Familienzelt Hauptstraße )",
    "region": "Ebersbach",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-19",
-   "end": null,
-   "time": "10:30",
-   "title": "GESCHICHTENINSEL - VORLESEN FÜR KINDER – für Kinder ab 4 - 8 Jahren",
-   "org": "Stadtbibliothek Göppingen",
-   "place": "Stadtbibliothek",
-   "desc": "DEUTSCHE GESCHICHTENINSEL",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2023/11/08/17/39/53978686/gcc_6917-bearbeitet_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/gqepugs90k",
-   "region": "Göppingen",
    "importance": 2
   },
   {
@@ -710,7 +697,7 @@
    "title": "Sulpacher Dorfweihnacht",
    "link": "https://www.ebersbach.de//Sulpacher-Dorfweihnacht-event-appointment1924",
    "org": "Sulpacher Dorfgemeinschaft e.V.",
-   "place": "Dorfplatz Sulpach",
+   "place": "Sulpach",
    "desc": "Hof der Familie Stohrer Roßwälder Straße 9 Sulpach",
    "region": "Ebersbach",
    "importance": 2
@@ -751,19 +738,6 @@
    "desc": "Basketball-Action kurz vor Weihnachten!",
    "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/10/22/15/23/26712388/versus_knights_dez26_256.jpg",
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/hng7p2kbys",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-23",
-   "end": null,
-   "time": "19:00",
-   "title": "Stammtisch im Gärtnerhof – mit Johannes M. Jeutter",
-   "org": "Gärtnerhof Jeutter",
-   "place": "Gärtnerhof Jeutter",
-   "desc": "Unser Stammtisch lädt alle Garten- und Naturfreunde zu einer gemütlichen Runde auf den Gärtnerhof ein – Fragen stellen, Erfahrungen teilen, Ideen mitnehmen.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/03/31/09/07/31555816/dscf4786_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hh5wkf8532",
    "region": "Göppingen",
    "importance": 1
   },
@@ -1397,6 +1371,19 @@
   {
    "start": "2027-01-23",
    "end": null,
+   "time": "09:00",
+   "title": "BILDUNG 2027 – Die zentrale Bildungsmesse im Landkreis Göppingen",
+   "org": "NPG Messe und Veranstaltungs-GmbH",
+   "place": "EWS Arena",
+   "desc": "HOL' DIR BILDUNG! - Auf der Bildungsmesse wird es wieder viel zu entdecken geben. Sowohl für Schüler*innen, Bewerber*innen und Bildungsinteressierte, als auch für Unternehmen, die sich zukünftigen Mitarbeitern aus dem Landkreis als attraktiver Arbeitgeber präsentieren möchten.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/05/06/12/06/26798954/mdb101604940_caf8da89b4_512.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/gqnc7sfthm",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
+   "start": "2027-01-23",
+   "end": null,
    "time": "10:00",
    "title": "Praxisteil Obstbaumschnitt",
    "link": "https://www.ebersbach.de//Praxisteil-Obstbaumschnitt-event-appointment5061",
@@ -1416,6 +1403,32 @@
    "place": "",
    "desc": "",
    "region": "Ebersbach",
+   "importance": 1
+  },
+  {
+   "start": "2027-01-23",
+   "end": null,
+   "time": "20:00",
+   "title": "TRËİ · STIMMKLANG Festival – One’s For Sorrow, Two’s For Joy",
+   "org": "ODEON Kultur & Kontakt e.V.",
+   "place": "Altes E-Werk",
+   "desc": "Eine Hommage an all die Frauen, die uns seit Jahrtausenden und oft unsichtbar am Rande des Lebens singend begleiten.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/08/03/17/57/34845488/270123_kv1_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hl04mkp0f5",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
+   "start": "2027-01-23",
+   "end": null,
+   "time": "20:00",
+   "title": "Steffen Sturm mit Tanja & Ines live im Bamboleo Göppingen",
+   "org": "Tanzlokal Bamboleo Göppingen",
+   "place": "Tanzlokal Bamboleo",
+   "desc": "𝗱𝗮𝘃𝗼𝗿 - 𝗱𝗮𝘇𝘄𝗶𝘀𝗰𝗵𝗲𝗻 - 𝗱𝗮𝗻𝗮𝗰𝗵: 𝗗𝗜𝗦𝗖𝗢𝗙𝗢𝗫-𝗣𝗮𝗿𝘁𝘆 𝗺𝗶𝘁 𝗗𝗝 𝗙𝗿𝗮𝗻𝗸💃🏻🕺🏻",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/02/10/40/19494379/2027-01-23_steffen_sturm_256.svg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hop8wyc8l2",
+   "region": "Göppingen",
    "importance": 1
   },
   {
