@@ -1,70 +1,7 @@
 {
- "updated": "2026-12-09T16:46",
+ "updated": "2026-12-10T18:14",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-09",
-   "end": null,
-   "time": "15:00",
-   "title": "Führung durch die Ausstellung \"Endlichkeit und Ewigkeit - Tod, Bestattung, Friedhofs- und Erinnerungskultur in Göppingen im Wandel der Zeit\"",
-   "org": "Archiv und Museen",
-   "place": "Museum im Storchen",
-   "desc": "Die Bestattungs- und Erinnerungskultur spiegelt seit jeher religiösen, sozialen und gesellschaftlichen Wandel wider. In der Ausstellung wird dies am Beispiel Göppingen historisch beleuchtet.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/07/24/18/42/56865365/denkmal-liebe-anna-maria-manz_beschnitten_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hkp4uth8zm",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-09",
-   "end": null,
-   "time": "18:30",
-   "title": "Warum guter Schlaf alles ist - und was die meisten dabei übersehen",
-   "org": "Volkshochschule Göppingen - Ferienprogramm",
-   "place": "vhs-Haus",
-   "desc": "Schlecht geschlafen - und wieder einen Tag im Akku-Sparmodus durchgezogen?",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/11/20/13/53/28136487/vhs_gp_sch_logo_4c-02_1920x1280_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hjk5ujbbrn",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-09",
-   "end": null,
-   "time": "19:00",
-   "title": "Mäschlestreff",
-   "link": "https://www.ebersbach.de//Maeschlestreff-event-appointment4423",
-   "org": "",
-   "place": "",
-   "desc": "",
-   "region": "Ebersbach",
-   "importance": 0
-  },
-  {
-   "start": "2026-12-10",
-   "end": null,
-   "time": "10:00",
-   "title": "Betriebsführung bei Lambert GmbH - Marktschirme, Markisen und Sonnensegel",
-   "org": "Volkshochschule Göppingen",
-   "place": "vhs-Haus",
-   "desc": "Die LAMBERT GmbH zeigt, wie aus Marktschirmen, Markisen und Sonnensegeln hochwertige Lösungen für Märkte, Gastronomie und Privatkunden entstehen.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/08/06/09/48/48675307/vhs_gp_sch_logo_4c-02_1920x1280_1920_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hl484svatp",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-10",
-   "end": null,
-   "time": "15:00",
-   "title": "Adventlicher Nachmittag mit Kaffee, Gebäck und Musik",
-   "link": "https://www.ebersbach.de//Adventlicher-Nachmittag-mit-Kaffee-Gebaeck-und-Musik-event-appointment4959",
-   "org": "Stadtseniorenrat",
-   "place": "Haus Filsblick",
-   "desc": "",
-   "region": "Ebersbach",
-   "importance": 2
-  },
   {
    "start": "2026-12-10",
    "end": null,
@@ -157,11 +94,11 @@
    "start": "2026-12-11",
    "end": null,
    "time": "16:30",
-   "title": "Bilderbuchkino \"Ein Apfel für alle\"",
-   "link": "https://www.ebersbach.de//Bilderbuchkino-Ein-Apfel-fuer-alle-event-appointment4622",
+   "title": "Adventsprogramm bei Bücher tun Gutes-family",
+   "link": "https://www.ebersbach.de//Adventsprogramm-bei-Buecher-tun-Gutes-family-event-appointment4710",
    "org": "Bücher tun Gutes e.V.",
    "place": "Ebersbach",
-   "desc": "",
+   "desc": "Alle Termine im Kinderbuchladen im Bahnhof Ebersbach außer 27.11.: Adventsfilm im Kinder- und Jugendzentrum E3 5.12.: Bilderbuchkino beim Ebersbacher Adventszauber ( Familienzelt Hauptstraße ) 6.12.: Bilderbuchkino beim Ebersbacher Adventszauber ( Familienzelt Hauptstraße )",
    "region": "Ebersbach",
    "importance": 2
   },
@@ -169,11 +106,11 @@
    "start": "2026-12-11",
    "end": null,
    "time": "16:30",
-   "title": "Adventsprogramm bei Bücher tun Gutes-family",
-   "link": "https://www.ebersbach.de//Adventsprogramm-bei-Buecher-tun-Gutes-family-event-appointment4710",
+   "title": "Bilderbuchkino \"Ein Apfel für alle\"",
+   "link": "https://www.ebersbach.de//Bilderbuchkino-Ein-Apfel-fuer-alle-event-appointment4622",
    "org": "Bücher tun Gutes e.V.",
    "place": "Ebersbach",
-   "desc": "Alle Termine im Kinderbuchladen im Bahnhof Ebersbach außer 27.11.: Adventsfilm im Kinder- und Jugendzentrum E3 5.12.: Bilderbuchkino beim Ebersbacher Adventszauber ( Familienzelt Hauptstraße ) 6.12.: Bilderbuchkino beim Ebersbacher Adventszauber ( Familienzelt Hauptstraße )",
+   "desc": "",
    "region": "Ebersbach",
    "importance": 2
   },
@@ -1030,9 +967,9 @@
    "end": null,
    "time": "10:30",
    "title": "Weißwurstfrühstück",
-   "link": "https://www.ebersbach.de//Weisswurstfruehstueck-event-appointment4594",
-   "org": "",
-   "place": "",
+   "link": "https://www.ebersbach.de//Weisswurstfruehstueck-event-appointment5074",
+   "org": "Turn-und Gesangverein Roßwälden e.V.",
+   "place": "Roßwälden",
    "desc": "",
    "region": "Ebersbach",
    "importance": 1
@@ -1042,7 +979,7 @@
    "end": null,
    "time": "10:30",
    "title": "Weißwurstfrühstück",
-   "link": "https://www.ebersbach.de//Weisswurstfruehstueck-event-appointment5074",
+   "link": "https://www.ebersbach.de//Weisswurstfruehstueck-event-appointment4594",
    "org": "",
    "place": "",
    "desc": "",
@@ -1434,6 +1371,19 @@
   {
    "start": "2027-01-24",
    "end": null,
+   "time": "16:00",
+   "title": "„ONE DAY MORE…“– weil jeder neue Tag Hoffnung in sich trägt!",
+   "org": "Ev. Verbundkirchengemeinde Göppingen",
+   "place": "Oberhofenkirche",
+   "desc": "Ein Tag noch bis Hoffnung aufbricht. Ein Tag noch zwischen Angst und Zuversicht. Ein Tag, an dem Menschen lieben, leiden, kämpfen und nicht wissen, was das Morgen bringt.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/01/15/56/10119218/20270124_agd-one-day-more_erlebe-goeppingen_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hoods8mgdq",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-01-24",
+   "end": null,
    "time": "18:00",
    "title": "Neujahrskonzert",
    "link": "https://www.ebersbach.de//Neujahrskonzert-event-appointment4971",
@@ -1441,6 +1391,19 @@
    "place": "",
    "desc": "",
    "region": "Ebersbach",
+   "importance": 2
+  },
+  {
+   "start": "2027-01-24",
+   "end": null,
+   "time": "18:00",
+   "title": "Yungchen Lhamo · STIMMKLANG Festival – One Drop Of Kindness",
+   "org": "ODEON Kultur & Kontakt e.V.",
+   "place": "Altes E-Werk",
+   "desc": "Ein Tropfen Freundlichkeit macht glücklich! Hören, staunen, träumen...",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/08/03/18/16/01200370/270124_kv1_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hl054v6b4z",
+   "region": "Göppingen",
    "importance": 2
   },
   {
@@ -1670,6 +1633,30 @@
    "desc": "",
    "region": "Ebersbach",
    "importance": 1
+  },
+  {
+   "start": "2027-03-09",
+   "end": null,
+   "time": "19:00",
+   "title": "Linux-Café mitmacherei",
+   "link": "https://www.ebersbach.de//Linux-Cafe-mitmacherei-event-appointment4852",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 0
+  },
+  {
+   "start": "2027-03-10",
+   "end": null,
+   "time": "19:00",
+   "title": "Mäschlestreff",
+   "link": "https://www.ebersbach.de//Maeschlestreff-event-appointment5021",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 0
   }
  ]
 }
