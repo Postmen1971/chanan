@@ -1,95 +1,7 @@
 {
- "updated": "2026-12-10T18:14",
+ "updated": "2026-12-11T19:37",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-10",
-   "end": null,
-   "time": "17:00",
-   "title": "Café Asyl",
-   "link": "https://www.ebersbach.de//Cafe-Asyl-event-appointment3728",
-   "org": "",
-   "place": "",
-   "desc": "",
-   "region": "Ebersbach",
-   "importance": 0
-  },
-  {
-   "start": "2026-12-10",
-   "end": null,
-   "time": "18:00",
-   "title": "Kommerzielle Nutzung des Weltraums und rechtliche Rahmenbedingungen",
-   "org": "Göppinger Technikforum e.V.",
-   "place": "Hochschule Esslingen Campus Göppingen",
-   "desc": "Wer darf was? Wer haftet wofür?",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/10/09/09/19/15632585/26_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hn1lv9m2yn",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-10",
-   "end": null,
-   "time": "19:30",
-   "title": "Rubens oder Rembrandt? Werke der Holländischen und Flämischen Malerei des Barock in der Alten Pinakothek - online",
-   "org": "Volkshochschule Göppingen - Ferienprogramm",
-   "place": "",
-   "desc": "1581 schlug die Geburtsstunde der Republik der Vereinigten Niederlande, als sich die sieben nördlichen niederländischen Provinzen von der spanischen Herrschaft lossagten.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/11/20/13/53/28136487/vhs_gp_sch_logo_4c-02_1920x1280_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hjjxu7rkfx",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-10",
-   "end": null,
-   "time": "20:00",
-   "title": "Irish Set Dance – by Staufer Set Dancers",
-   "org": "Irischer Kulturverein Göppingen e.V.",
-   "place": "Reader’s Irish Pub",
-   "desc": "Tanz zum Zuschauen und mitmachen",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2025/02/11/10/19/43688492/set-dance-hey-goeppingen_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h4inkqgr81",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-10",
-   "end": null,
-   "time": "20:00",
-   "title": "Bingo im Irish Pub – Spannung, Spaß und Freigetränke gewinnen!",
-   "org": "Irischer Kulturverein Göppingen e.V.",
-   "place": "Reader’s Irish Pub",
-   "desc": "Spiel, Spaß und Spannung",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/05/08/20/59/47717360/chatgpt-image-8_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hicb5dj1m9",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-11",
-   "end": null,
-   "time": "12:00",
-   "title": "Mittagstisch",
-   "link": "https://www.ebersbach.de//Mittagstisch-event-appointment4435",
-   "org": "",
-   "place": "",
-   "desc": "",
-   "region": "Ebersbach",
-   "importance": 0
-  },
-  {
-   "start": "2026-12-11",
-   "end": null,
-   "time": "14:30",
-   "title": "KKC - Weihnachtsgeschenke basteln",
-   "link": "https://www.ebersbach.de//KKC-Weihnachtsgeschenke-basteln-event-appointment4937",
-   "org": "Dorfgemeinschaft Bünzwangen e.V.",
-   "place": "Bünzwangen",
-   "desc": "Treffpunkt im Historischen Rathaus Bünzwangen",
-   "region": "Ebersbach",
-   "importance": 2
-  },
   {
    "start": "2026-12-11",
    "end": null,
@@ -99,18 +11,6 @@
    "org": "Bücher tun Gutes e.V.",
    "place": "Ebersbach",
    "desc": "Alle Termine im Kinderbuchladen im Bahnhof Ebersbach außer 27.11.: Adventsfilm im Kinder- und Jugendzentrum E3 5.12.: Bilderbuchkino beim Ebersbacher Adventszauber ( Familienzelt Hauptstraße ) 6.12.: Bilderbuchkino beim Ebersbacher Adventszauber ( Familienzelt Hauptstraße )",
-   "region": "Ebersbach",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-11",
-   "end": null,
-   "time": "16:30",
-   "title": "Bilderbuchkino \"Ein Apfel für alle\"",
-   "link": "https://www.ebersbach.de//Bilderbuchkino-Ein-Apfel-fuer-alle-event-appointment4622",
-   "org": "Bücher tun Gutes e.V.",
-   "place": "Ebersbach",
-   "desc": "",
    "region": "Ebersbach",
    "importance": 2
   },
@@ -980,9 +880,9 @@
    "time": "10:30",
    "title": "Weißwurstfrühstück",
    "link": "https://www.ebersbach.de//Weisswurstfruehstueck-event-appointment4594",
-   "org": "",
-   "place": "",
-   "desc": "",
+   "org": "Turn-und Gesangverein Roßwälden e.V.",
+   "place": "Roßwälden",
+   "desc": "Turnhalle Roßwälden Wellinger Straße 27 73061 Ebersbach an der Fils",
    "region": "Ebersbach",
    "importance": 1
   },
@@ -1145,8 +1045,8 @@
    "time": "11:00",
    "title": "Selbstverteidigungskurs",
    "link": "https://www.ebersbach.de//Selbstverteidigungskurs-event-appointment4902",
-   "org": "",
-   "place": "",
+   "org": "Dorfgemeinschaft Bünzwangen e.V.",
+   "place": "Bünzwangen",
    "desc": "",
    "region": "Ebersbach",
    "importance": 1
@@ -1657,6 +1557,54 @@
    "desc": "",
    "region": "Ebersbach",
    "importance": 0
+  },
+  {
+   "start": "2027-03-11",
+   "end": null,
+   "time": "17:00",
+   "title": "Café Asyl",
+   "link": "https://www.ebersbach.de//Cafe-Asyl-event-appointment4905",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 0
+  },
+  {
+   "start": "2027-03-12",
+   "end": null,
+   "time": "12:00",
+   "title": "Mittagstisch",
+   "link": "https://www.ebersbach.de//Mittagstisch-event-appointment5006",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 0
+  },
+  {
+   "start": "2027-03-14",
+   "end": null,
+   "time": "16:00",
+   "title": "Jahreskonzert",
+   "link": "https://www.ebersbach.de//Jahreskonzert-event-appointment4878",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 2
+  },
+  {
+   "start": "2027-03-20",
+   "end": null,
+   "time": "13:30",
+   "title": "Ebersbacher Seniorennachmittag",
+   "link": "https://www.ebersbach.de//Ebersbacher-Seniorennachmittag-event-appointment4921",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 1
   }
  ]
 }
