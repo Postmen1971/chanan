@@ -1,70 +1,7 @@
 {
- "updated": "2026-12-12T18:16",
+ "updated": "2026-12-13T17:45",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-12",
-   "end": null,
-   "time": "14:00",
-   "title": "Repair-Café mitmacherei",
-   "link": "https://www.ebersbach.de//Repair-Cafe-mitmacherei-event-appointment3631",
-   "org": "Das Repair-Café in Ebersbach",
-   "place": "Ebersbach",
-   "desc": "Seminarräume unterhalb der Stadtbibliothek Kirchbergstraße 2, Ebersbach an der Fils",
-   "region": "Ebersbach",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-12",
-   "end": null,
-   "time": "18:00",
-   "title": "Adventskonzert",
-   "link": "https://www.ebersbach.de//Adventskonzert-event-appointment4593",
-   "org": "Turn-und Gesangverein Roßwälden e.V.",
-   "place": "Roßwälden",
-   "desc": "Turnhalle Roßwälden Wellinger Straße 27 73061 Ebersbach an der Fils",
-   "region": "Ebersbach",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-12",
-   "end": null,
-   "time": "20:00",
-   "title": "BlöZinger – Das Ziel ist im Weg",
-   "org": "ODEON Kultur & Kontakt e.V.",
-   "place": "Altes E-Werk",
-   "desc": "Großes Kino, keine Leinwand – das gibt’s nur bei BlöZinger.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/07/29/12/30/37241342/261212_kv1_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hkud5dkjy1",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-12",
-   "end": null,
-   "time": "20:00",
-   "title": "Almhüttenrocker LIVE im WinterZauber – Rock · Pop · Oldies · Schlager · Party – Musik für alle!",
-   "org": "WinterZauber P5 Göppingen",
-   "place": "LAMBERT GmbH",
-   "desc": "Die Almhüttenrocker live im WinterZauber im Weberpark – Eintritt frei, Hutgeld gern gesehen.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/08/11/03/15500308/almhuettenrocker_titelbild_16x9_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hovvbdioto",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-12",
-   "end": null,
-   "time": "21:00",
-   "title": "TWO IDIOTS OF DUTY – Acoustic Live Music | Rock Classics, Pop Hits & Pub Anthems",
-   "org": "Irischer Kulturverein Göppingen e.V.",
-   "place": "Reader’s Irish Pub",
-   "desc": "Zwei Jungs, eine Gitarre und jede Menge gute Laune! Marcel & Luca bringen handgemachte Akustikmusik, bekannte Hits und eine ordentliche Portion Humor in den Reader’s Irish Pub.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/02/09/06/30711961/grungiges-konzertposter_-two-idiots-of-duty_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hodea70neu",
-   "region": "Göppingen",
-   "importance": 1
-  },
   {
    "start": "2026-12-13",
    "end": null,
@@ -75,19 +12,6 @@
    "place": "Roßwälden",
    "desc": "",
    "region": "Ebersbach",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-13",
-   "end": null,
-   "time": "15:00",
-   "title": "Öffentliche Führung mit Veronika Adam – Ausstellung DAS DORF ALS BÜHNE - Bilder als erzählerische Panoramen",
-   "org": "Kunsthalle Göppingen",
-   "place": "Schloss Filseck",
-   "desc": "In der Ausstellung Das Dorf als Bühne – Bilder als erzählerische Panoramen erkunden Künstlerinnen und Künstler unterschiedlicher Epochen den ländlichen Erfahrungsraum.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/03/10/44/10657267/karl-hurm-kuehe-auf-dem-gefrorenen-see-1998-Oel-auf-hartfaser-buchheim-museum-der-phantasie-bernried-am-starnberger-see_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hntfcr2xdt",
-   "region": "Göppingen",
    "importance": 2
   },
   {
@@ -1148,8 +1072,8 @@
    "time": "10:00",
    "title": "Praxisteil Obstbaumschnitt",
    "link": "https://www.ebersbach.de//Praxisteil-Obstbaumschnitt-event-appointment5061",
-   "org": "",
-   "place": "",
+   "org": "Obst und Gartenbauverein Roßwälden e.V.",
+   "place": "Roßwälden",
    "desc": "",
    "region": "Ebersbach",
    "importance": 1
@@ -1160,9 +1084,9 @@
    "time": "14:00",
    "title": "Repair-Café mitmacherei",
    "link": "https://www.ebersbach.de//Repair-Cafe-mitmacherei-event-appointment4862",
-   "org": "",
-   "place": "",
-   "desc": "",
+   "org": "Das Repair-Café in Ebersbach",
+   "place": "Ebersbach",
+   "desc": "Seminarräume unterhalb der Stadtbibliothek Kirchbergstraße 2, Ebersbach an der Fils",
    "region": "Ebersbach",
    "importance": 1
   },
@@ -1255,6 +1179,19 @@
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/h8essrk1sg",
    "region": "Göppingen",
    "importance": 2
+  },
+  {
+   "start": "2027-01-27",
+   "end": null,
+   "time": null,
+   "title": "Augenerkrankungen in der zweiten Lebenshälfte",
+   "org": "Volkshochschule Göppingen - Ferienprogramm",
+   "place": "vhs-Haus",
+   "desc": "Grauer Star, Makuladegeneration, Grüner Star",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/11/20/13/53/28136487/vhs_gp_sch_logo_4c-02_1920x1280_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hiqhqckv3u",
+   "region": "Göppingen",
+   "importance": 1
   },
   {
    "start": "2027-01-27",
@@ -1574,6 +1511,30 @@
    "time": "19:00",
    "title": "Mäschlestreff",
    "link": "https://www.ebersbach.de//Maeschlestreff-event-appointment5023",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 0
+  },
+  {
+   "start": "2027-04-08",
+   "end": null,
+   "time": "15:00",
+   "title": "Treff im Bürgerhaus",
+   "link": "https://www.ebersbach.de//Treff-im-Buergerhaus-event-appointment4948",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 0
+  },
+  {
+   "start": "2027-04-08",
+   "end": null,
+   "time": "17:00",
+   "title": "Café Asyl",
+   "link": "https://www.ebersbach.de//Cafe-Asyl-event-appointment4906",
    "org": "",
    "place": "",
    "desc": "",
