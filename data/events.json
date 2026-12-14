@@ -1,57 +1,7 @@
 {
- "updated": "2026-12-13T17:45",
+ "updated": "2026-12-14T19:19",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-13",
-   "end": null,
-   "time": "11:00",
-   "title": "Roßwälder Weihnachtsmarkt",
-   "link": "https://www.ebersbach.de//Rosswaelder-Weihnachtsmarkt-event-appointment3714",
-   "org": "Förderverein der Grundschule Roßwälden e. V.",
-   "place": "Roßwälden",
-   "desc": "",
-   "region": "Ebersbach",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-13",
-   "end": null,
-   "time": "16:00",
-   "title": "Weilermer Dorfweihnacht",
-   "link": "https://www.ebersbach.de//Weilermer-Dorfweihnacht-event-appointment4962",
-   "org": "Gesangverein Eintracht Weiler",
-   "place": "",
-   "desc": "",
-   "region": "Ebersbach",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-13",
-   "end": null,
-   "time": "18:00",
-   "title": "Jahreskonzert 2026 – \"The Sound of Crime\"",
-   "org": "Musikvereinigung Göppingen-Holzheim e. V.",
-   "place": "St. Bernhard Kirche",
-   "desc": "Nichts bleibt ungehört",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/08/16/28/08057421/plakat_final_png_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hnz1w75d3t",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-13",
-   "end": null,
-   "time": "19:00",
-   "title": "Fortschreiten – von Konstantin Küspert",
-   "org": "Dacapo Theater Göppingen e.V.",
-   "place": "Altes E-Werk",
-   "desc": "eine Science-Fiction Komödie",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/05/11/21/19/02399878/img_1339_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hifnhwes3i",
-   "region": "Göppingen",
-   "importance": 1
-  },
   {
    "start": "2026-12-15",
    "end": null,
@@ -1135,8 +1085,8 @@
    "time": "18:00",
    "title": "Neujahrskonzert",
    "link": "https://www.ebersbach.de//Neujahrskonzert-event-appointment4971",
-   "org": "",
-   "place": "",
+   "org": "Akkordeonorchester Ebersbach/Fils e.V.",
+   "place": "Ebersbach · Das CREDO Evangelisch-methodistische Kirche",
    "desc": "",
    "region": "Ebersbach",
    "importance": 2
@@ -1206,13 +1156,26 @@
    "importance": 0
   },
   {
+   "start": "2027-01-28",
+   "end": null,
+   "time": "18:00",
+   "title": "Altersvorsorge für Frauen",
+   "org": "Kath. Erwachsenenbildung Kreis Göppingen e.V.",
+   "place": "Katholisches Gemeindehaus St. Maria",
+   "desc": "Finanzielle Freiheit heute und morgen",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/02/05/08/15/34747972/altersvorsorge_adobestock_398019150_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hk5vies32f",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
    "start": "2027-01-29",
    "end": null,
    "time": "15:00",
    "title": "Gedächtnistraining mit Aktivierung",
    "link": "https://www.ebersbach.de//Gedaechtnistraining-mit-Aktivierung-event-appointment4922",
-   "org": "",
-   "place": "",
+   "org": "Stadtseniorenrat",
+   "place": "Ebersbach · Haus Filsblick",
    "desc": "",
    "region": "Ebersbach",
    "importance": 1
@@ -1472,6 +1435,18 @@
   {
    "start": "2027-03-14",
    "end": null,
+   "time": "14:30",
+   "title": "Seniorennachmittag Bünzwangen",
+   "link": "https://www.ebersbach.de//Seniorennachmittag-Buenzwangen-event-appointment5106",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 1
+  },
+  {
+   "start": "2027-03-14",
+   "end": null,
    "time": "16:00",
    "title": "Jahreskonzert",
    "link": "https://www.ebersbach.de//Jahreskonzert-event-appointment4878",
@@ -1480,6 +1455,18 @@
    "desc": "",
    "region": "Ebersbach",
    "importance": 2
+  },
+  {
+   "start": "2027-03-19",
+   "end": null,
+   "time": "18:00",
+   "title": "KKC - Abenteuer Sternwarte",
+   "link": "https://www.ebersbach.de//KKC-Abenteuer-Sternwarte-event-appointment5105",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 1
   },
   {
    "start": "2027-03-20",
