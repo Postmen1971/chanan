@@ -1,33 +1,7 @@
 {
- "updated": "2026-12-14T19:19",
+ "updated": "2026-12-15T23:08",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-15",
-   "end": null,
-   "time": "14:00",
-   "title": "Hinter den Kulissen der Barbarossa-Therme -",
-   "org": "Volkshochschule Göppingen",
-   "place": "vhs-Haus",
-   "desc": "Die Göppinger Barbarossa-Thermen stehen für Bewegung und Entspannung. Um den Gästen ein erholsames Badeerlebnis zu ermöglichen, sind im Hintergrund allerdings viel Arbeit und viel Aufwand nötig.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/08/06/09/48/48675307/vhs_gp_sch_logo_4c-02_1920x1280_1920_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hl47zpyen6",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-15",
-   "end": null,
-   "time": "19:00",
-   "title": "Alphakurs – die weltweit beliebte Kursreihe jetzt auch in Göppingen",
-   "org": "Filmteam St. Maria",
-   "place": "Katholisches Gemeindehaus St. Maria",
-   "desc": "Abendessen, Gemeinschaft, Impuls, Diskussionsrunde, Sinn des Lebens",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/08/28/16/00/05902647/oben_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hlrljw0943",
-   "region": "Göppingen",
-   "importance": 1
-  },
   {
    "start": "2026-12-16",
    "end": null,
@@ -245,6 +219,19 @@
    "place": "Ebersbach",
    "desc": "Alle Termine im Kinderbuchladen im Bahnhof Ebersbach außer 27.11.: Adventsfilm im Kinder- und Jugendzentrum E3 5.12.: Bilderbuchkino beim Ebersbacher Adventszauber ( Familienzelt Hauptstraße ) 6.12.: Bilderbuchkino beim Ebersbacher Adventszauber ( Familienzelt Hauptstraße )",
    "region": "Ebersbach",
+   "importance": 2
+  },
+  {
+   "start": "2026-12-19",
+   "end": null,
+   "time": "10:00",
+   "title": "Göppinger Adventszauber – Gemeinsam Gutes tun: Weihnachtsstand zugunsten der Kinderklinik",
+   "org": "Göppinger Adventszauber – gemeinsam Gutes tun",
+   "place": "Göppingen",
+   "desc": "Frische Waffeln, rote Wurst, Glühwein und Kinderpunsch für einen guten Zweck. Alle Einnahmen gehen an den Förderverein Kinderklinik und SPZ Göppingen.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/10/12/51/47873394/1d5c1d01-489a-49bd-905e-28dbfc9d2a10_512_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hoy58usyb4",
+   "region": "Göppingen",
    "importance": 2
   },
   {
@@ -470,6 +457,19 @@
   {
    "start": "2026-12-27",
    "end": null,
+   "time": "11:15",
+   "title": "Konzert: Sonnengesang – Franziskus von Assisi zum 800. Todesjahr",
+   "org": "Michael-Kirche",
+   "place": "Michael-Kirche",
+   "desc": "Cristina Popa -van Grootel, Klavier Evert van Grootel, Tenor",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/14/08/42/02266158/grafik9_256.svg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hp2duvsr5q",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
+   "start": "2026-12-27",
+   "end": null,
    "time": "15:00",
    "title": "Tanzen am Sonntag mit Kaffee und Kuchen – immer am letzten Sonntag im Monat",
    "org": "Tanzlokal Bamboleo Göppingen",
@@ -665,10 +665,10 @@
    "end": null,
    "time": "10:30",
    "title": "Weißwurstfrühstück",
-   "link": "https://www.ebersbach.de//Weisswurstfruehstueck-event-appointment5074",
+   "link": "https://www.ebersbach.de//Weisswurstfruehstueck-event-appointment4594",
    "org": "Turn-und Gesangverein Roßwälden e.V.",
    "place": "Roßwälden",
-   "desc": "",
+   "desc": "Turnhalle Roßwälden Wellinger Straße 27 73061 Ebersbach an der Fils",
    "region": "Ebersbach",
    "importance": 1
   },
@@ -677,10 +677,10 @@
    "end": null,
    "time": "10:30",
    "title": "Weißwurstfrühstück",
-   "link": "https://www.ebersbach.de//Weisswurstfruehstueck-event-appointment4594",
+   "link": "https://www.ebersbach.de//Weisswurstfruehstueck-event-appointment5074",
    "org": "Turn-und Gesangverein Roßwälden e.V.",
    "place": "Roßwälden",
-   "desc": "Turnhalle Roßwälden Wellinger Straße 27 73061 Ebersbach an der Fils",
+   "desc": "",
    "region": "Ebersbach",
    "importance": 1
   },
@@ -810,6 +810,18 @@
    "desc": "",
    "region": "Ebersbach",
    "importance": 0
+  },
+  {
+   "start": "2027-01-14",
+   "end": null,
+   "time": "18:30",
+   "title": "Dorfinnenentwicklung Weiler",
+   "link": "https://www.ebersbach.de//Dorfinnenentwicklung-Weiler-event-appointment5108",
+   "org": "Rathaus",
+   "place": "Weiler · Bürgerhaus Weiler",
+   "desc": "Wie wollen wir im Alter und in Zukunft in Weiler und Ebersbach leben? Im Rahmen der Dorfinnenentwicklung Weiler laden die Stadt Ebersbach an der Fils, Ortsvorsteher Oliver Knur und das Planungsbüro Baader Konzept herzlich zu einer Informationsveranstaltung mit dem Titel „Zukunft Wohnen in Ebersbach – Informationen, Ideen und Initiativen“ ein. Die Veranstaltung findet am Donnerstag, 14. Januar 2027, von 18.30 Uhr bis ca. 21.00 Uhr im Bürgerhaus Weiler (Weilerstr. 35) statt. Nach der Begrüßung durch Ortsvorsteher Oliver Knur und Dr. Heike Weippert (Stadt Ebersbach) erwartet die Besucherinnen und Besucher ein abwechslungsreiches Programm mit praxisnahen Impulsen: Neue Wohnformen, Wohnangebote und Initiativen – eine Übersicht (Dr. Sabine Müller-Herbers, Baader Konzept GmbH) Betreutes Wohnen in Ebersbach (Monika Mayer, ASB Region Alb & Stauferland) Barrierefreier Umbau konkret (Ferdinand Klei",
+   "region": "Ebersbach",
+   "importance": 1
   },
   {
    "start": "2027-01-14",
@@ -1174,11 +1186,37 @@
    "time": "15:00",
    "title": "Gedächtnistraining mit Aktivierung",
    "link": "https://www.ebersbach.de//Gedaechtnistraining-mit-Aktivierung-event-appointment4922",
-   "org": "Stadtseniorenrat",
-   "place": "Ebersbach · Haus Filsblick",
+   "org": "",
+   "place": "",
    "desc": "",
    "region": "Ebersbach",
    "importance": 1
+  },
+  {
+   "start": "2027-01-29",
+   "end": null,
+   "time": "20:00",
+   "title": "DIE COMEDIAN HARMONISTS – \"Irgendwo auf der Welt gibt's ein kleines bisschen Glück\"",
+   "org": "Stadt Göppingen - Kulturbüro",
+   "place": "Stadthalle",
+   "desc": "Berlin 1927: Harry Frommermann träumt davon, ein eigenes Gesangsensemble zu gründen. Inspiriert vom amerikanischen Vokalquartett The Revelers sucht er per Annonce nach Mitsängern",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/07/02/14/22/08783361/die-comedian-harmonists_c-bo-lahola_07_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hjykxrvap1",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-01-29",
+   "end": null,
+   "time": "20:00",
+   "title": "Marie Spaemann · STIMMKLANG Festival – Both",
+   "org": "ODEON Kultur & Kontakt e.V.",
+   "place": "Altes E-Werk",
+   "desc": "Die musikalische Reise der Cellistin und Singer-Songwriterin Marie Spaemann fasziniert. Sie erzählt ihre bezaubernden Geschichten als Ein-Frau-Band – mit Cello, einer Loop-Station und ihrer Stimme.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/08/03/18/38/53587580/270129_kv1_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hl05rk4auc",
+   "region": "Göppingen",
+   "importance": 2
   },
   {
    "start": "2027-01-30",
@@ -1510,18 +1548,6 @@
    "time": "15:00",
    "title": "Treff im Bürgerhaus",
    "link": "https://www.ebersbach.de//Treff-im-Buergerhaus-event-appointment4948",
-   "org": "",
-   "place": "",
-   "desc": "",
-   "region": "Ebersbach",
-   "importance": 0
-  },
-  {
-   "start": "2027-04-08",
-   "end": null,
-   "time": "17:00",
-   "title": "Café Asyl",
-   "link": "https://www.ebersbach.de//Cafe-Asyl-event-appointment4906",
    "org": "",
    "place": "",
    "desc": "",
