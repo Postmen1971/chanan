@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:08",
+ "updated": "2026-12-16T14:25",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
   {
@@ -1081,6 +1081,19 @@
   {
    "start": "2027-01-24",
    "end": null,
+   "time": null,
+   "title": "Regionalwettbewerb JUGEND MUSIZIERT – Landkreise Esslingen, Göppingen und Rems-Murr",
+   "org": "Städtische Jugendmusikschule Göppingen",
+   "place": "Städtische Jugendmusikschule Göppingen \"Haus Illig\"",
+   "desc": "Öffentliche Wettbewerbsvorspiele in der Jugendmusikschule, im Rathaus und in der Stadthalle",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/15/22/22/43419960/jms-gp_jumu-2027_web_512.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hp4408pztx",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
+   "start": "2027-01-24",
+   "end": null,
    "time": "16:00",
    "title": "„ONE DAY MORE…“– weil jeder neue Tag Hoffnung in sich trägt!",
    "org": "Ev. Verbundkirchengemeinde Göppingen",
@@ -1241,6 +1254,32 @@
    "desc": "",
    "region": "Ebersbach",
    "importance": 1
+  },
+  {
+   "start": "2027-01-30",
+   "end": null,
+   "time": "20:00",
+   "title": "Samstags: Tanzen & Party mit Discofox und mehr",
+   "org": "Tanzlokal Bamboleo Göppingen",
+   "place": "Tanzlokal Bamboleo",
+   "desc": "Wir nehmen Euch mit auf eine musikalische Zeitreise der größten Fox-Hits von damals bis heute, internationale und deutsche Schlager und natürlich auch Freestyle und Dancefloor zum Abtanzen.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/10/08/12/05/32575133/samstag_frank_neu_256.svg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hi1yg3vkj1",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-01-30",
+   "end": null,
+   "time": "20:00",
+   "title": "Eva Klesse Quartett & Freunde · STIMMKLANG Festival",
+   "org": "ODEON Kultur & Kontakt e.V.",
+   "place": "Altes E-Werk",
+   "desc": "Was heißt es, eine Stimme zu haben? Was heißt es, sich Gehör zu verschaffen? Spannende Geschichten - spannungsvoller Jazz!",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/08/04/10/42/23987246/270130_kv1_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hl0wbcocja",
+   "region": "Göppingen",
+   "importance": 2
   },
   {
    "start": "2027-02-04",
