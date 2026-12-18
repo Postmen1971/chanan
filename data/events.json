@@ -1,33 +1,7 @@
 {
- "updated": "2026-12-17T09:52",
+ "updated": "2026-12-18T09:38",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-17",
-   "end": null,
-   "time": "17:00",
-   "title": "Santa Claus – Das neue Weihnachtsmusical",
-   "org": "Why Not Events und Kommunikation UG",
-   "place": "Stadthalle",
-   "desc": "Weihnachten steht vor der Tür! Die Vorbereitungen für den großen Tag sind schon fast abgeschlossen. Aber was ist mit Santa Claus los? Er hat keine Lust mehr „der Weihnachtsmann“ zu sein.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/01/09/11/58/10914278/santa-claus-hp_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hcigvgcjcu",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-17",
-   "end": null,
-   "time": "20:00",
-   "title": "Irish Pub Quiz – in englischer Sprache",
-   "org": "Irischer Kulturverein Göppingen e.V.",
-   "place": "Reader’s Irish Pub",
-   "desc": "Irish Pub Quiz",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2025/02/04/20/31/35737092/pub-quiz-ey-goeppingen_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h4besa61e6",
-   "region": "Göppingen",
-   "importance": 1
-  },
   {
    "start": "2026-12-18",
    "end": null,
@@ -76,32 +50,6 @@
    "desc": "Comedyflash - Die Stand Up Comedy Show",
    "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/06/23/09/50/24512824/stand-up-hp_512.svg",
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/hjqjq45rwj",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-18",
-   "end": null,
-   "time": "20:00",
-   "title": "𝗧𝗔𝗡𝗭𝗧𝗥𝗘𝗙𝗙 𝗮𝗺 𝗙𝗿𝗲𝗶𝘁𝗮𝗴",
-   "org": "Tanzlokal Bamboleo Göppingen",
-   "place": "Tanzlokal Bamboleo",
-   "desc": "mit DJ Frank 💃🏻🕺🏻",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/11/10/44/41230583/2026-12-18_freitag_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/ho23idcesh",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-18",
-   "end": null,
-   "time": "22:00",
-   "title": "Santa is coming – Party im WinterZauber – DJ Lukkes & Dennis Musiol · Hip-Hop, Mixed Music, House",
-   "org": "WinterZauber P5 Göppingen",
-   "place": "LAMBERT GmbH",
-   "desc": "Die Weihnachtsparty im WinterZauber mit DJ Lukkes und Dennis Musiol – ab 18, Einlass 22 Uhr.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/08/22/24/22648391/santaiscoming_titelbild_16x9_512.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/howdk97zb8",
    "region": "Göppingen",
    "importance": 2
   },
@@ -338,6 +286,19 @@
    "importance": 1
   },
   {
+   "start": "2026-12-25",
+   "end": null,
+   "time": "17:00",
+   "title": "ÖFFENTLICHE FÜHRUNG mit Dr. Melanie Ardjah",
+   "org": "Kunsthalle Göppingen",
+   "place": "Kunsthalle Göppingen",
+   "desc": "Helmut Baumann Kunstpreis 2027 mit den nominierten Künstler*innen: Enrico Bach, Sabrina Haunsperg, Myriam Holme, Jihye Park, Neomi Strittmatter",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/09/06/05457575/helmut-baumann-kunstpreis_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h21eoqqbqd",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
    "start": "2026-12-26",
    "end": null,
    "time": "16:00",
@@ -349,6 +310,19 @@
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/hooe9ax8u1",
    "region": "Göppingen",
    "importance": 1
+  },
+  {
+   "start": "2026-12-26",
+   "end": null,
+   "time": "17:00",
+   "title": "ÖFFENTLICHE FÜHRUNG mit Dr. Kai Bleifuß – Aktuelle Ausstellung",
+   "org": "Kunsthalle Göppingen",
+   "place": "Kunsthalle Göppingen",
+   "desc": "Helmut Baumann Kunstpreis 2027 mit den nominierten Künstler*innen: Enrico Bach, Sabrina Haunsperg, Myriam Holme, Jihye Park, Neomi Strittmatter",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/09/06/05457575/helmut-baumann-kunstpreis_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/graekwa94k",
+   "region": "Göppingen",
+   "importance": 2
   },
   {
    "start": "2026-12-26",
@@ -390,6 +364,19 @@
    "importance": 1
   },
   {
+   "start": "2026-12-27",
+   "end": null,
+   "time": "17:00",
+   "title": "ÖFFENTLICHE FÜHRUNG mit Dr. Kai Bleifuß – Aktuelle Ausstellung",
+   "org": "Kunsthalle Göppingen",
+   "place": "Kunsthalle Göppingen",
+   "desc": "Helmut Baumann Kunstpreis 2027 mit den nominierten Künstler*innen: Enrico Bach, Sabrina Haunsperg, Myriam Holme, Jihye Park, Neomi Strittmatter",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/09/06/05457575/helmut-baumann-kunstpreis_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hp6073p59t",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
    "start": "2026-12-28",
    "end": null,
    "time": null,
@@ -412,6 +399,19 @@
    "desc": "Kommen Sie auf unseren geschichtsträchtigen Hohenstaufen, lassen Sie sich von der beginnenden Abendstimmung einfangen.",
    "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/01/04/16/01/19563855/42_rauhnacht-fuehrung_256.jpg",
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/h2ty12pdja",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2026-12-28",
+   "end": null,
+   "time": "16:00",
+   "title": "Öffentliche Führung durch das Jüdische Museum",
+   "org": "Archiv und Museen",
+   "place": "Jüdisches Museum Göppingen",
+   "desc": "Führung mit Margit Haas",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/03/27/14/16/25629499/flyer_beschnitten_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hp5tox5xh6",
    "region": "Göppingen",
    "importance": 1
   },
@@ -455,6 +455,19 @@
    "importance": 2
   },
   {
+   "start": "2027-01-03",
+   "end": null,
+   "time": "17:00",
+   "title": "ÖFFENTLICHE FÜHRUNG mit Dr. Kai Bleifuß – Aktuelle Ausstellung",
+   "org": "Kunsthalle Göppingen",
+   "place": "Kunsthalle Göppingen",
+   "desc": "Helmut Baumann Kunstpreis 2027 mit den nominierten Künstler*innen: Enrico Bach, Sabrina Haunsperg, Myriam Holme, Jihye Park, Neomi Strittmatter",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/09/06/05457575/helmut-baumann-kunstpreis_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hp60b6itt4",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
    "start": "2027-01-05",
    "end": null,
    "time": "20:00",
@@ -492,6 +505,19 @@
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/hogu2xd03y",
    "region": "Göppingen",
    "importance": 1
+  },
+  {
+   "start": "2027-01-06",
+   "end": null,
+   "time": "17:00",
+   "title": "ÖFFENTLICHE FÜHRUNG mit Dr. Kai Bleifuß – Aktuelle Ausstellung",
+   "org": "Kunsthalle Göppingen",
+   "place": "Kunsthalle Göppingen",
+   "desc": "Helmut Baumann Kunstpreis 2027 mit den nominierten Künstler*innen: Enrico Bach, Sabrina Haunsperg, Myriam Holme, Jihye Park, Neomi Strittmatter",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/09/06/05457575/helmut-baumann-kunstpreis_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hp60992rj3",
+   "region": "Göppingen",
+   "importance": 2
   },
   {
    "start": "2027-01-07",
@@ -673,6 +699,19 @@
   {
    "start": "2027-01-13",
    "end": null,
+   "time": "12:00",
+   "title": "LUNCHTIME – Mittagspausenführung aktuelle Ausstellung",
+   "org": "Kunsthalle Göppingen",
+   "place": "Kunsthalle Göppingen",
+   "desc": "Verbringen Sie Ihre Mittagspause in der Kunsthalle Göppingen!",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/09/06/05457575/helmut-baumann-kunstpreis_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/gqgq4ev83l",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
+   "start": "2027-01-13",
+   "end": null,
    "time": "19:00",
    "title": "Mäschlestreff",
    "link": "https://www.ebersbach.de//Maeschlestreff-event-appointment5017",
@@ -746,6 +785,32 @@
    "importance": 1
   },
   {
+   "start": "2027-01-14",
+   "end": null,
+   "time": "19:00",
+   "title": "Vortrag: Regina Jonas - Die erste Rabbinerin",
+   "org": "Archiv und Museen",
+   "place": "Jüdisches Museum Göppingen",
+   "desc": "Vortrag von Rabbinerin Dr. Ulrike Offenberg, Berlin",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/17/11/37/18323446/debbie-cooper-8719_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hp5turlphn",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
+   "start": "2027-01-15",
+   "end": null,
+   "time": "18:00",
+   "title": "AFTER WORK – Ausstellung Helmut Baumann Kunstpreis 2027",
+   "org": "Kunsthalle Göppingen",
+   "place": "Kunsthalle Göppingen",
+   "desc": "Kunst betrachten und selber machen … Wieso eigentlich Kunst „nur“ betrachten? Wir laden Sie ein, Theorie und Praxis zu verbinden – und das … After Work!",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/09/06/05457575/helmut-baumann-kunstpreis_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/gug2s0so9r",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
    "start": "2027-01-15",
    "end": null,
    "time": "20:00",
@@ -806,6 +871,19 @@
    "desc": "In der Ausstellung Das Dorf als Bühne – Bilder als erzählerische Panoramen erkunden Künstlerinnen und Künstler unterschiedlicher Epochen den ländlichen Erfahrungsraum.",
    "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/03/10/44/10657267/karl-hurm-kuehe-auf-dem-gefrorenen-see-1998-Oel-auf-hartfaser-buchheim-museum-der-phantasie-bernried-am-starnberger-see_256.jpg",
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/hntfdw7xsw",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-01-17",
+   "end": null,
+   "time": "17:00",
+   "title": "HIGHLIGHTFÜHRUNG – Mit Myriam Holme und Dr. Melanie Ardjah",
+   "org": "Kunsthalle Göppingen",
+   "place": "Kunsthalle Göppingen",
+   "desc": "Lassen Sie sich von der nominierten Künstlerin Myriam Holme zu ihrer künstlerischen Arbeit führen und erhalten Sie einzigartige und direkte Einblicke in die kreativen Prozesse und Hintergründe.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/09/06/05457575/helmut-baumann-kunstpreis_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h9ii8uu27e",
    "region": "Göppingen",
    "importance": 1
   },
@@ -885,6 +963,19 @@
    "desc": "",
    "region": "Ebersbach",
    "importance": 1
+  },
+  {
+   "start": "2027-01-21",
+   "end": null,
+   "time": "19:00",
+   "title": "KUNST & LITERATUR – Lesung mit Dr. Kai Bleifuß und Dr. Gerd Kolter",
+   "org": "Kunsthalle Göppingen",
+   "place": "Kunsthalle Göppingen",
+   "desc": "Eine Lesung mit ausgewählter Literatur zur Ausstellung.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/09/06/05457575/helmut-baumann-kunstpreis_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/gpx8908qqz",
+   "region": "Göppingen",
+   "importance": 2
   },
   {
    "start": "2027-01-22",
@@ -1016,6 +1107,19 @@
   {
    "start": "2027-01-24",
    "end": null,
+   "time": "17:00",
+   "title": "HIGHLIGHTFÜHRUNG – Mit Enrico Bach und Dr. Melanie Ardjah",
+   "org": "Kunsthalle Göppingen",
+   "place": "Kunsthalle Göppingen",
+   "desc": "Lassen Sie sich vom nominierten Künstler Enrico Bach zu seiner künstlerischen Arbeit führen und erhalten Sie einzigartige und direkte Einblicke in die kreativen Prozesse und Hintergründe.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/09/06/05457575/helmut-baumann-kunstpreis_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hp60taao81",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-01-24",
+   "end": null,
    "time": "18:00",
    "title": "Neujahrskonzert",
    "link": "https://www.ebersbach.de//Neujahrskonzert-event-appointment4971",
@@ -1099,6 +1203,19 @@
    "desc": "Finanzielle Freiheit heute und morgen",
    "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/02/05/08/15/34747972/altersvorsorge_adobestock_398019150_256.jpg",
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/hk5vies32f",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-01-28",
+   "end": null,
+   "time": "20:00",
+   "title": "donnerstags: Tanzen & Party mit DISCOFOX und mehr",
+   "org": "Tanzlokal Bamboleo Göppingen",
+   "place": "Tanzlokal Bamboleo",
+   "desc": "Wir nehmen Euch mit auf eine musikalische Zeitreise der größten Fox-Hits von damals bis heute, internationale und deutsche Schlager und natürlich auch Freestyle und Dancefloor zum Abtanzen.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/10/28/10/19/09062134/donnerstag_frank_neu_neu_256.svg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hnmn4hux2s",
    "region": "Göppingen",
    "importance": 1
   },
