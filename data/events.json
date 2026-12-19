@@ -1,58 +1,7 @@
 {
- "updated": "2026-12-18T09:38",
+ "updated": "2026-12-19T09:15",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-18",
-   "end": null,
-   "time": "15:00",
-   "title": "Gedächtnistraining mit Aktivierung",
-   "link": "https://www.ebersbach.de//Gedaechtnistraining-mit-Aktivierung-event-appointment4742",
-   "org": "Stadtseniorenrat",
-   "place": "Ebersbach · Haus Filsblick",
-   "desc": "",
-   "region": "Ebersbach",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-18",
-   "end": null,
-   "time": "18:00",
-   "title": "Pen&Paper Rollenspiel-Abende beim FRoG e.V.",
-   "org": "Fantastik & Rollenspiel Göppingen FRoG",
-   "place": "Bürgerhaus Göppingen",
-   "desc": "Pen&Paper Rollenspielrunden für alle Interessierte",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2025/02/28/16/43/17812490/design-ohne-titel_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h51p20yq16",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-18",
-   "end": null,
-   "time": "18:00",
-   "title": "9. Adventstreff",
-   "org": "TSV Bartenbach",
-   "place": "Dorfplatz Bartenbach",
-   "desc": "Zum neunten Mal findet das Bartenbacher Adventstreffen an vier Freitagen während der Adventszeit statt.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/10/12/13/58/23924756/adobestock_293136374_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hn54cgc9p4",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-18",
-   "end": null,
-   "time": "20:00",
-   "title": "Comedyflash – Die Stand Up Comedy Show LIVE",
-   "org": "Stadthalle",
-   "place": "Stadthalle",
-   "desc": "Comedyflash - Die Stand Up Comedy Show",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/06/23/09/50/24512824/stand-up-hp_512.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hjqjq45rwj",
-   "region": "Göppingen",
-   "importance": 2
-  },
   {
    "start": "2026-12-19",
    "end": null,
@@ -140,19 +89,6 @@
    "desc": "Spitzenhandball in Göppingen",
    "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2025/08/13/15/00/26501002/20250308_fag_sgf-25_256.jpg",
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/hn0pho7si2",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-19",
-   "end": null,
-   "time": "20:00",
-   "title": "Karaoke – 🎤 Sing mit! Die große Karaoke-Nacht",
-   "org": "Irischer Kulturverein Göppingen e.V.",
-   "place": "Reader’s Irish Pub",
-   "desc": "Bringt eure Lieblingssongs mit und erlebt einen Abend voller Musik, Spaß und guter Stimmung!",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2025/02/11/01/03/24436294/karaoke-ey-goeppingen_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h4i8694pxz",
    "region": "Göppingen",
    "importance": 1
   },
@@ -798,6 +734,32 @@
    "importance": 2
   },
   {
+   "start": "2027-01-14",
+   "end": null,
+   "time": "20:00",
+   "title": "Irish Set Dance – by Staufer Set Dancers",
+   "org": "Irischer Kulturverein Göppingen e.V.",
+   "place": "Reader’s Irish Pub",
+   "desc": "Tanz zum Zuschauen und mitmachen",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2025/02/11/10/19/43688492/set-dance-hey-goeppingen_256.svg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h4inkqgr81",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-01-14",
+   "end": null,
+   "time": "20:00",
+   "title": "Bingo im Irish Pub – Spannung, Spaß und Freigetränke gewinnen!",
+   "org": "Irischer Kulturverein Göppingen e.V.",
+   "place": "Reader’s Irish Pub",
+   "desc": "Spiel, Spaß und Spannung",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/05/08/20/59/47717360/chatgpt-image-8_256.svg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hicb5dj1m9",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
    "start": "2027-01-15",
    "end": null,
    "time": "18:00",
@@ -807,6 +769,19 @@
    "desc": "Kunst betrachten und selber machen … Wieso eigentlich Kunst „nur“ betrachten? Wir laden Sie ein, Theorie und Praxis zu verbinden – und das … After Work!",
    "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/09/06/05457575/helmut-baumann-kunstpreis_256.jpg",
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/gug2s0so9r",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
+   "start": "2027-01-15",
+   "end": null,
+   "time": "20:00",
+   "title": "Open Session – offene Musikrunde",
+   "org": "Irischer Kulturverein Göppingen e.V.",
+   "place": "Reader’s Irish Pub",
+   "desc": "Musiziere gemeinsam mit anderen in gemütlicher Atmosphäre",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2025/02/04/20/51/11076132/open-session-ey-goeppingen_256.svg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h4bf0l8xbq",
    "region": "Göppingen",
    "importance": 2
   },
@@ -1225,8 +1200,8 @@
    "time": "15:00",
    "title": "Gedächtnistraining mit Aktivierung",
    "link": "https://www.ebersbach.de//Gedaechtnistraining-mit-Aktivierung-event-appointment4922",
-   "org": "",
-   "place": "",
+   "org": "Stadtseniorenrat",
+   "place": "Ebersbach · Haus Filsblick",
    "desc": "",
    "region": "Ebersbach",
    "importance": 1
@@ -1691,6 +1666,18 @@
    "time": "19:00",
    "title": "Mäschlestreff",
    "link": "https://www.ebersbach.de//Maeschlestreff-event-appointment5023",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 0
+  },
+  {
+   "start": "2027-04-08",
+   "end": null,
+   "time": "15:00",
+   "title": "Treff im Bürgerhaus",
+   "link": "https://www.ebersbach.de//Treff-im-Buergerhaus-event-appointment4948",
    "org": "",
    "place": "",
    "desc": "",
