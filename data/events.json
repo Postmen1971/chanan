@@ -1,45 +1,7 @@
 {
- "updated": "2026-12-20T09:24",
+ "updated": "2026-12-21T10:36",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-20",
-   "end": null,
-   "time": "16:00",
-   "title": "Sulpacher Dorfweihnacht",
-   "link": "https://www.ebersbach.de//Sulpacher-Dorfweihnacht-event-appointment1924",
-   "org": "Sulpacher Dorfgemeinschaft e.V.",
-   "place": "Sulpach",
-   "desc": "Hof der Familie Stohrer Roßwälder Straße 9 Sulpach",
-   "region": "Ebersbach",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-20",
-   "end": null,
-   "time": "16:00",
-   "title": "DER NUSSKNACKER – Nussknacker ist Weihnachten!",
-   "org": "Stadthalle",
-   "place": "Stadthalle",
-   "desc": "Zauberhafte Weihnachtsklassik: Tschaikowskys „Der Nussknacker“ – auf Tournee mit italienischem Star-Ensemble",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/05/06/14/07/41788011/web_nuss_2025_32x20_text_02_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hi9tq5iklg",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-20",
-   "end": null,
-   "time": "16:45",
-   "title": "Weihnachtskonzert mit Rudy Giovannini – 10 Jahre \"Zauber der Weihnacht\"",
-   "org": "Weihnachtsstimmung mit Rudy Giovannini",
-   "place": "Jebenhausen",
-   "desc": "Am 20. Dezember 2026 erwartet Sie in der Bruder-Klaus-Kirche in Göppingen-Jebenhausen ein ganz besonderes Ereignis: „10Jahre Zauber der Weihnacht\" mit Rudy Giovannini“.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/09/21/12/55/56703522/flyer-vorne_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hmhx72lnvy",
-   "region": "Göppingen",
-   "importance": 2
-  },
   {
    "start": "2026-12-22",
    "end": null,
@@ -1147,8 +1109,8 @@
    "time": "17:00",
    "title": "Fackelwanderung (trockene Witterung)",
    "link": "https://www.ebersbach.de//Fackelwanderung-trockene-Witterung-event-appointment4977",
-   "org": "",
-   "place": "",
+   "org": "RVI Büchenbronn",
+   "place": "Büchenbronn",
    "desc": "",
    "region": "Ebersbach",
    "importance": 1
@@ -1163,6 +1125,19 @@
    "desc": "Wir nehmen Euch mit auf eine musikalische Zeitreise der größten Fox-Hits von damals bis heute, internationale und deutsche Schlager und natürlich auch Freestyle und Dancefloor zum Abtanzen.",
    "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/10/08/12/05/32575133/samstag_frank_neu_256.svg",
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/hi1yg3vkj1",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-01-30",
+   "end": null,
+   "time": "20:00",
+   "title": "Karaoke – 🎤 Sing mit! Die große Karaoke-Nacht",
+   "org": "Irischer Kulturverein Göppingen e.V.",
+   "place": "Reader’s Irish Pub",
+   "desc": "Bringt eure Lieblingssongs mit und erlebt einen Abend voller Musik, Spaß und guter Stimmung!",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2025/02/11/01/03/24436294/karaoke-ey-goeppingen_256.svg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h4i8694pxz",
    "region": "Göppingen",
    "importance": 1
   },
@@ -1281,6 +1256,19 @@
    "desc": "",
    "region": "Ebersbach",
    "importance": 0
+  },
+  {
+   "start": "2027-02-04",
+   "end": null,
+   "time": "17:00",
+   "title": "Digitaler Nachlass",
+   "org": "Kath. Erwachsenenbildung Kreis Göppingen e.V.",
+   "place": "Geschäftsstelle Kath. Erwachsenenbildung, 2. OG",
+   "desc": "Der Vortrag gibt Auskunft, wie das niedrigschwellig gelingen kann.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/07/13/09/52/38284019/270204_digitaler-nachlass_canva-ai_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hk5vp9zr1z",
+   "region": "Göppingen",
+   "importance": 1
   },
   {
    "start": "2027-02-06",
@@ -1605,6 +1593,30 @@
    "desc": "",
    "region": "Ebersbach",
    "importance": 0
+  },
+  {
+   "start": "2027-04-09",
+   "end": null,
+   "time": "12:00",
+   "title": "Mittagstisch",
+   "link": "https://www.ebersbach.de//Mittagstisch-event-appointment5007",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 0
+  },
+  {
+   "start": "2027-04-11",
+   "end": null,
+   "time": "10:30",
+   "title": "Weißwurstfrühstück",
+   "link": "https://www.ebersbach.de//Weisswurstfruehstueck-event-appointment5080",
+   "org": "",
+   "place": "",
+   "desc": "",
+   "region": "Ebersbach",
+   "importance": 1
   }
  ]
 }
