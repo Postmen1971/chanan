@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:36",
+ "updated": "2026-12-22T10:16",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
   {
@@ -424,6 +424,19 @@
    "desc": "Zauberhaftes Märchentheaterstück für Kids ab 4",
    "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/08/20/21/33/28313579/270110_kv1_256.jpg",
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/hlj1bbbsmk",
+   "region": "Göppingen",
+   "importance": 2
+  },
+  {
+   "start": "2027-01-10",
+   "end": null,
+   "time": "17:00",
+   "title": "ÖFFENTLICHE FÜHRUNG mit Joke Ruoff – Aktuelle Ausstellung",
+   "org": "Kunsthalle Göppingen",
+   "place": "Kunsthalle Göppingen",
+   "desc": "Helmut Baumann Kunstpreis 2027 mit den nominierten Künstler*innen: Enrico Bach, Sabrina Haunsperg, Myriam Holme, Jihye Park, Neomi Strittmatter",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/09/06/05457575/helmut-baumann-kunstpreis_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hk8g6dfd08",
    "region": "Göppingen",
    "importance": 2
   },
@@ -1267,6 +1280,45 @@
    "desc": "Der Vortrag gibt Auskunft, wie das niedrigschwellig gelingen kann.",
    "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/07/13/09/52/38284019/270204_digitaler-nachlass_canva-ai_256.jpg",
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/hk5vp9zr1z",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-02-05",
+   "end": null,
+   "time": "16:30",
+   "title": "Tabaluga und Lilli – Das Musical für die ganze Familie",
+   "org": "Stadthalle",
+   "place": "Stadthalle",
+   "desc": "Nachdem Tabaluga die Vernunft im ersten Teil gefunden hat, begibt er sich nun auf eine weitere phantastische Reise.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/07/01/08/15/10721941/tabaluga--lilli---social-media-vorlage---1920x1080_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hjzajo37j4",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-02-05",
+   "end": null,
+   "time": "20:00",
+   "title": "Bella Italia - deutsch-italienische Tanzparty",
+   "org": "Tanzlokal Bamboleo Göppingen",
+   "place": "Tanzlokal Bamboleo",
+   "desc": "𝗕𝗲𝗹𝗹𝗮 𝗜𝘁𝗮𝗹𝗶𝗮 - 𝗱𝗲𝘂𝘁𝘀𝗰𝗵-𝗶𝘁𝗮𝗹𝗶𝗲𝗻𝗶𝘀𝗰𝗵𝗲 𝗧𝗮𝗻𝘇𝗽𝗮𝗿𝘁𝘆 mit DJ Frank 💃🏻🕺🏻",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/06/11/42/49172715/1000387099_256.svg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hop9tyovwd",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-02-05",
+   "end": null,
+   "time": "21:00",
+   "title": "Kryptonite – Groovy Dance Music",
+   "org": "Fabrik für Kunst und Kultur E.v.",
+   "place": "Chapel Krypta",
+   "desc": "Neues und Altes von den 80er bis heute bei Kryptonite in der Chapel Göppingen.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/02/10/15/12/55446923/1749212953723_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hoqbj9ffba",
    "region": "Göppingen",
    "importance": 1
   },
