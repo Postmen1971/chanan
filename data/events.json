@@ -1,59 +1,7 @@
 {
- "updated": "2026-12-24T10:25",
+ "updated": "2026-12-25T10:35",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-24",
-   "end": null,
-   "time": "09:30",
-   "title": "Heiliger Morgen auf der Waldweihnacht – Alljährlicher \"Heiliger Morgen\" rund um den Göppinger Marktplatz",
-   "org": "Göppinger City e.V.",
-   "place": "Innenstadt",
-   "desc": "Auf der Waldweihnacht und in den Bars, Restaurants und Kneipen der Stadt.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2023/09/04/11/54/38555712/48396294_800370076976990_1704386590924603392_n_512.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/gobimtpzfj",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-24",
-   "end": null,
-   "time": "09:30",
-   "title": "Heiliger Morgen im Reader's Irish Pub – A new tradition begins!",
-   "org": "Irischer Kulturverein Göppingen e.V.",
-   "place": "Reader’s Irish Pub",
-   "desc": "Zum ersten Mal sind wir beim Göppinger Heiligen Morgen dabei.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/02/09/07/43735548/heiliger-morgen_-irische-weihnachtsetikette_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hode5yp9i3",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-24",
-   "end": null,
-   "time": "16:00",
-   "title": "Offenes Weihnachtsliedersingen – Schlosshofsingen an Heiligabend",
-   "org": "Göppinger Liederkranz 1826 e.V.",
-   "place": "Schlossplatz",
-   "desc": "Jedes Jahr lädt der Chor \"stimmt-so\" zum offenen Weihnachtsliedersingen im Göppinger Schlosshof ein.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2025/07/27/20/04/34521136/20241224_164405_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hjtakg4ngy",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-24",
-   "end": null,
-   "time": "16:00",
-   "title": "Heiligabend Gottesdienst – Stadthalle Göppingen",
-   "org": "Panorama Kirche Göppingen",
-   "place": "Stadthalle",
-   "desc": "Starte dein Weihnachten mit uns",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/27/14/46/48265964/heiligabend-flyer-01-vorderseite_dinlang--16-9_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hojwodys12",
-   "region": "Göppingen",
-   "importance": 1
-  },
   {
    "start": "2026-12-25",
    "end": null,
@@ -1306,6 +1254,19 @@
    "place": "",
    "desc": "",
    "region": "Ebersbach",
+   "importance": 1
+  },
+  {
+   "start": "2027-02-08",
+   "end": null,
+   "time": "19:30",
+   "title": "Wohin steuert die Welt? Francis Fukuyama im Gespräch mit Simon Strauß - online",
+   "org": "Volkshochschule Göppingen - Ferienprogramm",
+   "place": "",
+   "desc": "Auf welche Weltordnung steuern wir zu?",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/11/20/13/53/28136487/vhs_gp_sch_logo_4c-02_1920x1280_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/howwnisqhm",
+   "region": "Göppingen",
    "importance": 1
   },
   {
