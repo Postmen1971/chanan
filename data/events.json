@@ -1,33 +1,7 @@
 {
- "updated": "2026-12-26T10:00",
+ "updated": "2026-12-27T10:19",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-26",
-   "end": null,
-   "time": "16:00",
-   "title": "Frieden auf Erden - Hier und Jetzt – Abendgottesdienst für Ausgeschlafene Dezember 2026",
-   "org": "Ev. Verbundkirchengemeinde Göppingen",
-   "place": "Oberhofenkirche",
-   "desc": "Chor Company und New Generation, Leitung Jürgen Rothfuß Moderation und Texte: Johannes Frühbauer und Christoph Alber",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/01/16/14/23462837/20261226_agd-frieden-auf-erden_chor-comp-erlebe-goeppingen_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hooe9ax8u1",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-26",
-   "end": null,
-   "time": "17:00",
-   "title": "ÖFFENTLICHE FÜHRUNG mit Dr. Kai Bleifuß – Aktuelle Ausstellung",
-   "org": "Kunsthalle Göppingen",
-   "place": "Kunsthalle Göppingen",
-   "desc": "Helmut Baumann Kunstpreis 2027 mit den nominierten Künstler*innen: Enrico Bach, Sabrina Haunsperg, Myriam Holme, Jihye Park, Neomi Strittmatter",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/09/06/05457575/helmut-baumann-kunstpreis_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/graekwa94k",
-   "region": "Göppingen",
-   "importance": 2
-  },
   {
    "start": "2026-12-27",
    "end": null,
@@ -1266,6 +1240,32 @@
    "desc": "",
    "region": "Ebersbach",
    "importance": 0
+  },
+  {
+   "start": "2027-02-10",
+   "end": null,
+   "time": "19:00",
+   "title": "Was die Propheten des Alten Testaments uns zu sagen haben",
+   "org": "Kath. Erwachsenenbildung Kreis Göppingen e.V.",
+   "place": "",
+   "desc": "Kleine Galerie der Propheten – Vierteilige Online-Reihe mit Johannes J. Frühbauer",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/07/06/15/29/25508744/270217_propheten_iv_amos_biblioteca_nacional_de_portugal_256.svg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hk556dt5yq",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-02-10",
+   "end": null,
+   "time": "19:30",
+   "title": "Dreihundert Männer: Aufstieg und Fall der Deutschland AG",
+   "org": "Volkshochschule Göppingen - Ferienprogramm",
+   "place": "",
+   "desc": "Dreihundert deutsche Männer, schrieb Walther Rathenau zu Beginn des 20. Jahrhunderts, bestimmten die wirtschaftlichen Geschicke des Kontinents.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/11/20/13/53/28136487/vhs_gp_sch_logo_4c-02_1920x1280_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/howwreughv",
+   "region": "Göppingen",
+   "importance": 1
   },
   {
    "start": "2027-02-11",
