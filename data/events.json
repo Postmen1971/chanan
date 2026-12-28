@@ -1,46 +1,7 @@
 {
- "updated": "2026-12-27T10:19",
+ "updated": "2026-12-28T11:32",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-27",
-   "end": null,
-   "time": "11:15",
-   "title": "Konzert: Sonnengesang – Franziskus von Assisi zum 800. Todesjahr",
-   "org": "Michael-Kirche",
-   "place": "Michael-Kirche",
-   "desc": "Cristina Popa -van Grootel, Klavier Evert van Grootel, Tenor",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/14/08/42/02266158/grafik9_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hp2duvsr5q",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-27",
-   "end": null,
-   "time": "15:00",
-   "title": "Tanzen am Sonntag mit Kaffee und Kuchen – immer am letzten Sonntag im Monat",
-   "org": "Tanzlokal Bamboleo Göppingen",
-   "place": "Tanzlokal Bamboleo",
-   "desc": "Bei uns könnt Ihr ab 15.00 Uhr bei Kaffee und Kuchen Euer Tanzbein schwingen, Euch nach Herzenslust amüsieren und das Wochenende angenehm ausklingen lassen.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/08/27/10/31/18829685/2026-12_27_sonntag_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hlq8xd4th9",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-27",
-   "end": null,
-   "time": "17:00",
-   "title": "ÖFFENTLICHE FÜHRUNG mit Dr. Kai Bleifuß – Aktuelle Ausstellung",
-   "org": "Kunsthalle Göppingen",
-   "place": "Kunsthalle Göppingen",
-   "desc": "Helmut Baumann Kunstpreis 2027 mit den nominierten Künstler*innen: Enrico Bach, Sabrina Haunsperg, Myriam Holme, Jihye Park, Neomi Strittmatter",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/20/09/06/05457575/helmut-baumann-kunstpreis_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hp6073p59t",
-   "region": "Göppingen",
-   "importance": 2
-  },
   {
    "start": "2026-12-28",
    "end": null,
@@ -1266,6 +1227,19 @@
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/howwreughv",
    "region": "Göppingen",
    "importance": 1
+  },
+  {
+   "start": "2027-02-11",
+   "end": null,
+   "time": "15:00",
+   "title": "Geschichteninsel mit Caily – für Kinder ab 6 Jahren",
+   "org": "Stadtbibliothek Göppingen",
+   "place": "Stadtbibliothek",
+   "desc": "Hunde sprechen ihre eigene Sprache… und die kann man natürlich lernen.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/09/24/09/50/01302968/portraet-caily-gezeichnet_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h088dzbr1n",
+   "region": "Göppingen",
+   "importance": 2
   },
   {
    "start": "2027-02-11",
