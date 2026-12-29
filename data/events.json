@@ -1,20 +1,7 @@
 {
- "updated": "2026-12-28T11:32",
+ "updated": "2026-12-29T10:59",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-28",
-   "end": null,
-   "time": null,
-   "title": "18. Göppinger Waldweihnacht – Weihnachtsmarkt",
-   "org": "Göppinger City e.V.",
-   "place": "Marktplatz",
-   "desc": "Lichterglanz und Tannenduft, Hüttenzauber und Waldromantik beim Weihnachtsmarkt in Göppingen.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/01/28/15/04/28243534/waldweihnacht_512.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/gobimto4aq",
-   "region": "Göppingen",
-   "importance": 2
-  },
   {
    "start": "2026-12-28",
    "end": "2027-01-02",
@@ -25,19 +12,6 @@
    "desc": "Kommen Sie auf unseren geschichtsträchtigen Hohenstaufen, lassen Sie sich von der beginnenden Abendstimmung einfangen.",
    "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/01/04/16/01/19563855/42_rauhnacht-fuehrung_256.jpg",
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/h2ty12pdja",
-   "region": "Göppingen",
-   "importance": 1
-  },
-  {
-   "start": "2026-12-28",
-   "end": null,
-   "time": "16:00",
-   "title": "Öffentliche Führung durch das Jüdische Museum",
-   "org": "Archiv und Museen",
-   "place": "Jüdisches Museum Göppingen",
-   "desc": "Führung mit Margit Haas",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/03/27/14/16/25629499/flyer_beschnitten_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hp5tox5xh6",
    "region": "Göppingen",
    "importance": 1
   },
@@ -1264,6 +1238,19 @@
    "desc": "",
    "region": "Ebersbach",
    "importance": 0
+  },
+  {
+   "start": "2027-02-12",
+   "end": null,
+   "time": "19:00",
+   "title": "Die Magier Golden Ace – Chronik der Magie Tour 2026/27",
+   "org": "Stadthalle",
+   "place": "Stadthalle",
+   "desc": "Nach ihren gefeierten und ausverkauften Tourneen kehren die Magier und Hypnotiseure Golden Ace mit einer vollkommen neuen Show zurück.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/06/30/11/37/28757417/2027-02-12_die-magier-golden-ace-chroniken-der-magie-tour-202627---edg-titelbild_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hjycvph35n",
+   "region": "Göppingen",
+   "importance": 1
   },
   {
    "start": "2027-02-14",
