@@ -1,20 +1,7 @@
 {
- "updated": "2026-12-29T10:59",
+ "updated": "2026-12-30T10:46",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-28",
-   "end": "2027-01-02",
-   "time": "16:00",
-   "title": "Rauhnächte - Führungen – Führungen",
-   "org": "ipunkt im Rathaus",
-   "place": "Hohenstaufen",
-   "desc": "Kommen Sie auf unseren geschichtsträchtigen Hohenstaufen, lassen Sie sich von der beginnenden Abendstimmung einfangen.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/01/04/16/01/19563855/42_rauhnacht-fuehrung_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h2ty12pdja",
-   "region": "Göppingen",
-   "importance": 1
-  },
   {
    "start": "2026-12-30",
    "end": null,
@@ -53,6 +40,19 @@
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/hn9gzh8s50",
    "region": "Göppingen",
    "importance": 2
+  },
+  {
+   "start": "2027-01-02",
+   "end": null,
+   "time": "16:00",
+   "title": "Rauhnächte - Führungen – Führungen",
+   "org": "ipunkt im Rathaus",
+   "place": "Hohenstaufen",
+   "desc": "Kommen Sie auf unseren geschichtsträchtigen Hohenstaufen, lassen Sie sich von der beginnenden Abendstimmung einfangen.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/01/04/16/01/19563855/42_rauhnacht-fuehrung_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/h2ty12pdja",
+   "region": "Göppingen",
+   "importance": 1
   },
   {
    "start": "2027-01-03",
