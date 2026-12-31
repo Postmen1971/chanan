@@ -1,20 +1,7 @@
 {
- "updated": "2026-12-30T10:46",
+ "updated": "2026-12-31T10:57",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-30",
-   "end": null,
-   "time": "20:00",
-   "title": "Astrid Lindgren – Die Menschheit hat den Verstand verloren",
-   "org": "OPEN END KINO e.V.",
-   "place": "Staufen Kino Göppingen",
-   "desc": "Regie: Wilfried Haucke, D, S 2025, 98 Min.",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/09/05/20/14/01778202/astrid-lindgren_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hm0m724ol2",
-   "region": "Göppingen",
-   "importance": 1
-  },
   {
    "start": "2026-12-31",
    "end": null,
@@ -1262,6 +1249,32 @@
    "place": "",
    "desc": "",
    "region": "Ebersbach",
+   "importance": 1
+  },
+  {
+   "start": "2027-02-14",
+   "end": "2027-01-17",
+   "time": "11:00",
+   "title": "Vernissage \"Lichttauchen\" mit Heidi Hahn – Licht, Farbe und Wahrnehmung - Kunst auf Schloss Filseck",
+   "org": "Förderkreis Schloss Filseck e.V.",
+   "place": "Schloss Filseck",
+   "desc": "Vernissage und Ausstellung mit der Künstlerin Heidi Hahn",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/12/08/15/10/28679986/am-ende-der-zeit-heidi-hahn-100-x120-cm_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/how2i3xc94",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-02-14",
+   "end": null,
+   "time": "11:00",
+   "title": "Tattoo Convention Göppingen 2027 – Mit großen Tattoo Contests",
+   "org": "EWS Arena Betriebsgesellschaft mbH",
+   "place": "EWS Arena",
+   "desc": "Der Treffpunkt für Tattoo-Kunst, Kreativität und Lifestyle!",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/10/22/14/37/19302139/2000529698_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hng6fdkudv",
+   "region": "Göppingen",
    "importance": 1
   },
   {
