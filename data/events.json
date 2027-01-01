@@ -1,33 +1,7 @@
 {
- "updated": "2026-12-31T10:57",
+ "updated": "2027-01-01T11:07",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
-  {
-   "start": "2026-12-31",
-   "end": null,
-   "time": "17:00",
-   "title": "Silvesterkonzert der Berliner Philharmoniker live im Kino",
-   "org": "Berlin Phil Media",
-   "place": "Staufen Kino Göppingen",
-   "desc": "Machen Sie es sich im Kinosessel bequem: Erleben Sie die Berliner Philharmoniker live auf der Kinoleinwand!",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/11/25/15/44/47343043/keyvisual_1920x1080_bphil-kino_saison_256.svg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hohrgf83wb",
-   "region": "Göppingen",
-   "importance": 2
-  },
-  {
-   "start": "2026-12-31",
-   "end": null,
-   "time": "18:00",
-   "title": "Silvesterkonzert – Wort und Musik",
-   "org": "Ev. Verbundkirchengemeinde Göppingen",
-   "place": "Stadtkirche Göppingen",
-   "desc": "Barockorchester und Orgel",
-   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/10/16/12/38/55892652/bild-silvesterkonzert-2022-1_256.jpg",
-   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hn9gzh8s50",
-   "region": "Göppingen",
-   "importance": 2
-  },
   {
    "start": "2027-01-02",
    "end": null,
@@ -1274,6 +1248,19 @@
    "desc": "Der Treffpunkt für Tattoo-Kunst, Kreativität und Lifestyle!",
    "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/10/22/14/37/19302139/2000529698_256.jpg",
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/hng6fdkudv",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-02-15",
+   "end": null,
+   "time": "19:30",
+   "title": "Der Dreißigjährige Krieg: Europäische Katastrophe, deutsches Trauma 1618–1648",
+   "org": "Volkshochschule Göppingen - Ferienprogramm",
+   "place": "",
+   "desc": "Noch heute gilt „Dreißigjähriger Krieg“ als Metapher für die Schrecken des Krieges schlechthin, dauerte es doch Jahrzehnte, bis die Verwüstungen überwunden waren, die der längste Krieg auf deutschem B",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/11/20/13/53/28136487/vhs_gp_sch_logo_4c-02_1920x1280_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/howwu7r8ea",
    "region": "Göppingen",
    "importance": 1
   },
