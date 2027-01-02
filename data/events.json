@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:07",
+ "updated": "2027-01-02T10:26",
  "source": "Stadt Ebersbach an der Fils · Stadtmarketing Göppingen",
  "items": [
   {
@@ -1261,6 +1261,19 @@
    "desc": "Noch heute gilt „Dreißigjähriger Krieg“ als Metapher für die Schrecken des Krieges schlechthin, dauerte es doch Jahrzehnte, bis die Verwüstungen überwunden waren, die der längste Krieg auf deutschem B",
    "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2024/11/20/13/53/28136487/vhs_gp_sch_logo_4c-02_1920x1280_256.jpg",
    "link": "https://eventkalender.erlebe-dein-goeppingen.de/howwu7r8ea",
+   "region": "Göppingen",
+   "importance": 1
+  },
+  {
+   "start": "2027-02-16",
+   "end": null,
+   "time": "15:00",
+   "title": "Hofexkursion: Niederwälderhof Wangen",
+   "org": "Volkshochschule Göppingen",
+   "place": "vhs-Haus",
+   "desc": "Der Niederwälder Hof ist ein Familienunternehmen, das bereits in der dritten Generation von Familie Rösch geführt wird.",
+   "image": "https://eventkalender.erlebe-dein-goeppingen.de/data/media/2026/08/06/09/48/48675307/vhs_gp_sch_logo_4c-02_1920x1280_1920_256.jpg",
+   "link": "https://eventkalender.erlebe-dein-goeppingen.de/hl487re71h",
    "region": "Göppingen",
    "importance": 1
   },
